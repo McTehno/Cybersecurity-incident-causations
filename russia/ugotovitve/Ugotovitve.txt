@@ -1,0 +1,68 @@
+Ugotovitev 1 – Leto 2022 predstavlja izrazito časovno prelomnico
+	-V obdobju 2014–2021 je bilo skupaj dokumentiranih 104 incidentov oziroma povprečno 13 incidentov letno.
+	-Samo leta 2022 je bilo dokumentiranih 228 incidentov.
+	-To pomeni, da je bilo v enem samem letu dokumentiranih več kot dvakrat toliko incidentov kot v vseh osmih predhodnih letih skupaj.
+
+Ugotovitev 2 – Vsi incidenti leta 2022 so bili dokumentirani z datumom na dan začetka invazije ali pozneje
+
+	-Februarja je bilo dokumentiranih 18 incidentov, vsi na dan začetka invazije ali pozneje.
+
+	-Marca je bilo dokumentiranih 57 incidentov, kar predstavlja mesečni vrh.
+
+	-Aprila je bilo dokumentiranih še 35 incidentov.
+
+	-Marca in aprila skupaj je bilo zabeleženih 40,35 % vseh incidentov leta 2022.
+
+Ugotovitev 3 – Število incidentov po začetnem šoku ostaja nad ravnjo pred invazijo
+	- Leta 2023 se je število incidentov zmanjšalo za 84,21 % glede na leto 2022.
+	- V naslednjih letih je ponovno naraslo: 36 incidentov leta 2023, 47 leta 2024 in 74 leta 2025.
+	- Povprečno letno število incidentov v obdobju 2023–2025 je približno štirikrat večje kot v obdobju 2014–2021.
+
+Ugotovitev 4 – Trije sektorji izrazito prevladujejo v celotnem obdobju
+	- Javna uprava: 127 incidentov (25,97 %).
+	- Informacijski sektor: 102 incidenta (20,86 %).
+	- Finance in zavarovalništvo: 78 incidentov (15,95 %).
+	- Ti trije sektorji skupaj predstavljajo 62,78 % vseh dokumentiranih incidentov proti Rusiji.
+
+Ugotovitev 5 – Porast incidentov leta 2022 je zajel večino gospodarskih sektorjev
+	- Javna uprava je zabeležila največji porast (+63 incidentov), sledita informacijski sektor (+42) ter finance in zavarovalništvo (+36).
+	- Ti trije sektorji predstavljajo 64,38 % celotnega neto porasta incidentov med letoma 2021 in 2022.
+	- Število incidentov se je povečalo v 15 od 18 sektorskih kategorij.
+	- Porast kibernetske aktivnosti torej ni bil omejen samo na državne institucije.
+
+Ugotovitev 6 – Javna uprava in informacijski sektor ostajata vodilni tarči tudi po začetni fazi invazije
+	- Njun skupni delež vseh letnih incidentov je znašal:
+  		- 2022: 47,37 %,
+  		- 2023: 36,11 %,
+  		- 2024: 48,94 %,
+  		- 2025: 55,41 %.
+	- Leta 2025 je bilo več kot polovica vseh dokumentiranih incidentov usmerjenih proti tema dvema sektorjema.
+
+Ugotovitev 7 – Skozi čas se spreminja tudi relativna sektorska sestava incidentov
+	- Med letoma 2024 in 2025 je skupno število incidentov naraslo s 47 na 74.
+	- Kljub temu se je število incidentov v finančnem sektorju zmanjšalo z 11 na 5, njegov delež pa s 23,40 % na 6,76 %.
+	- V istem obdobju se je število incidentov v informacijskem sektorju podvojilo (z 11 na 22).
+	- To kaže, da se skozi čas ne spreminja samo obseg dokumentirane kibernetske aktivnosti, temveč tudi njena sektorska porazdelitev.
+
+Ugotovitev 8 – Med incidenti proti Rusiji prevladujejo disruptivni incidenti
+	- Disruptive: 274 incidentov (56,03 %).
+	- Exploitive: 189 incidentov (38,65 %).
+	- Mixed: 21 incidentov (4,29 %).
+	- Disruptivni incidenti predstavljajo več kot polovico vseh dokumentiranih incidentov v obdobju 2014–2025.
+
+Ugotovitev 9 – Porast leta 2022 je zajel obe glavni vrsti incidentov
+	- Število disruptivnih incidentov je naraslo s 3 na 121.
+	- Število exploitive incidentov je naraslo s 6 na 98.
+	- Disruptivni incidenti predstavljajo 53,88 %, exploitive pa 42,01 % neto porasta vseh incidentov leta 2022.
+
+Ugotovitev 10 – V dolgotrajni fazi vojne se povečuje relativna zastopanost disruptivnih incidentov
+	- Pred obsežno invazijo je delež disruptivnih incidentov znašal 49,04 %, v začetni fazi 53,07 %, v dolgotrajni fazi vojne pa 64,97 %.
+	- Delež exploitive incidentov se je med temi obdobji zmanjšal s 47,12 % na 26,75 %.
+	- V letih 2024 in 2025 je bilo približno 74 % vseh dokumentiranih incidentov disruptivnih.
+	- Sprememba ni bila enakomerna, saj so leta 2023 ponovno prevladovali exploitive incidenti.
+
+Ugotovitev 11 – External Denial of Service je najpogostejša podvrsta incidentov
+	- External Denial of Service: 169 incidentov (34,56 %).
+	- Exploitation of Application Server: 147 incidentov (30,06 %).
+	- Message Manipulation: 56 incidentov (11,45 %).
+	- Data Attack: 54 incidentov (11,04 %).
