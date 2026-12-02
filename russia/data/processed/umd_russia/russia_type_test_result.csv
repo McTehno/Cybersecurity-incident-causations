@@ -1,0 +1,2 @@
+sample_size,chi_square,df,p_value,cramers_v,minimum_expected,expected_below_5_pct,reject_h0
+484,16.48649391771151,4,0.0024312403191258775,0.13050479677432142,4.512396694214876,11.11111111111111,True

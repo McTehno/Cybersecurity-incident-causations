@@ -1,0 +1,16 @@
+period,rank,target_code,target_country,incident_count,share_pct
+Pre-invasion,1,USA,United States,205,41.164658634538156
+Pre-invasion,2,UKR,Ukraine,84,16.867469879518072
+Pre-invasion,3,GBR,United Kingdom,27,5.421686746987952
+Pre-invasion,4,FRA,France,21,4.216867469879518
+Pre-invasion,5,DEU,Germany,18,3.614457831325301
+Acute phase,1,UKR,Ukraine,126,21.21212121212121
+Acute phase,2,USA,United States,107,18.013468013468014
+Acute phase,3,POL,Poland,82,13.804713804713806
+Acute phase,4,LVA,Latvia,38,6.397306397306397
+Acute phase,5,LTU,Lithuania,37,6.228956228956229
+Prolonged war,1,USA,United States,394,43.392070484581495
+Prolonged war,2,UKR,Ukraine,84,9.251101321585903
+Prolonged war,3,ITA,Italy,66,7.268722466960352
+Prolonged war,4,GBR,United Kingdom,40,4.405286343612335
+Prolonged war,5,DEU,Germany,27,2.973568281938326

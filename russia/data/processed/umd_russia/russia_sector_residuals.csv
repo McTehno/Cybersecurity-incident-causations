@@ -1,0 +1,22 @@
+period,industry,adjusted_residual,observed,expected,p_adjusted,direction
+Pre-invasion,Public Administration,-0.27323604102135557,26,27.082815734989648,1.0,Underrepresented
+Pre-invasion,Information,-1.021077659770399,18,21.751552795031056,1.0,Underrepresented
+Pre-invasion,Finance and Insurance,1.6200310519409127,22,16.633540372670808,1.0,Overrepresented
+Pre-invasion,"Professional, Scientific, and Technical Services",0.5595758987623305,9,7.6770186335403725,1.0,Overrepresented
+Pre-invasion,Transportation and Warehousing,0.335322684011007,6,5.3312629399585925,1.0,Overrepresented
+Pre-invasion,Other Services (except Public Administration),4.029341417099477,13,5.118012422360248,0.001174600001650087,Overrepresented
+Pre-invasion,Other sectors,-2.9561189761183395,9,19.405797101449274,0.059192009262117054,Underrepresented
+Acute phase,Public Administration,0.8384516865424652,64,59.95031055900621,1.0,Overrepresented
+Acute phase,Information,-0.9265549810917458,44,48.149068322981364,1.0,Underrepresented
+Acute phase,Finance and Insurance,-0.20307498257035553,36,36.81987577639752,1.0,Underrepresented
+Acute phase,"Professional, Scientific, and Technical Services",-0.6919222985738336,15,16.993788819875775,1.0,Underrepresented
+Acute phase,Transportation and Warehousing,-0.32964331533649,11,11.801242236024844,1.0,Underrepresented
+Acute phase,Other Services (except Public Administration),-3.0741662481891288,4,11.329192546583851,0.0422183529114844,Underrepresented
+Acute phase,Other sectors,2.574099518385971,54,42.95652173913044,0.1809024495107228,Overrepresented
+Prolonged war,Public Administration,-0.660324035138933,37,39.966873706004144,1.0,Underrepresented
+Prolonged war,Information,1.8966341535402917,40,32.099378881987576,0.9838960749441047,Overrepresented
+Prolonged war,Finance and Insurance,-1.2105850249349357,20,24.546583850931675,1.0,Underrepresented
+Prolonged war,"Professional, Scientific, and Technical Services",0.2502521243209346,12,11.329192546583851,1.0,Overrepresented
+Prolonged war,Transportation and Warehousing,0.058602346389935146,8,7.867494824016563,1.0,Overrepresented
+Prolonged war,Other Services (except Public Administration),-0.24925109347481303,7,7.552795031055901,1.0,Underrepresented
+Prolonged war,Other sectors,-0.15978086256871044,28,28.63768115942029,1.0,Underrepresented

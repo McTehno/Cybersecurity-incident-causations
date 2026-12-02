@@ -1,0 +1,80 @@
+target_code,incident_count,target_country,share_pct
+USA,706,United States,35.3
+UKR,294,Ukraine,14.7
+POL,104,Poland,5.2
+ITA,93,Italy,4.65
+GBR,86,United Kingdom,4.3
+DEU,74,Germany,3.6999999999999997
+LTU,51,Lithuania,2.55
+FRA,49,France,2.45
+CAN,46,Canada,2.3
+LVA,43,Latvia,2.15
+CHE,33,Switzerland,1.6500000000000001
+AUS,25,Australia,1.25
+DNK,24,Denmark,1.2
+Unknown,22,Unknown target code,1.0999999999999999
+RUS,21,Russia,1.05
+CZE,20,Czechia,1.0
+JPN,19,Japan,0.95
+ISR,18,Israel,0.8999999999999999
+NLD,18,Netherlands,0.8999999999999999
+TWN,17,Taiwan,0.8500000000000001
+FIN,17,Finland,0.8500000000000001
+MDA,15,Moldova (the Republic of),0.75
+ESP,14,Spain,0.7000000000000001
+EST,13,Estonia,0.65
+NOR,12,Norway,0.6
+BRA,12,Brazil,0.6
+BEL,10,Belgium,0.5
+ROU,10,Romania,0.5
+AUT,8,Austria,0.4
+BGR,8,Bulgaria,0.4
+MEX,8,Mexico,0.4
+CHN,7,China,0.35000000000000003
+COL,6,Colombia,0.3
+CHL,5,Chile,0.25
+IRL,5,Ireland,0.25
+ARM,5,Armenia,0.25
+ARG,5,Argentina,0.25
+CRI,4,Costa Rica,0.2
+KOR,4,Korea (the Republic of),0.2
+SWE,4,Sweden,0.2
+GRC,4,Greece,0.2
+KAZ,4,Kazakhstan,0.2
+IND,3,India,0.15
+GEO,3,Georgia,0.15
+SVK,3,Slovakia,0.15
+GTM,3,Guatemala,0.15
+LUX,3,Luxembourg,0.15
+PHL,3,Philippines,0.15
+SAU,2,Saudi Arabia,0.1
+ZAF,2,South Africa,0.1
+PER,2,Peru,0.1
+AZE,2,Azerbaijan,0.1
+ARE,2,United Arab Emirates,0.1
+FJI,2,Fiji,0.1
+ECU,2,Ecuador,0.1
+KEN,2,Kenya,0.1
+BGD,1,Bangladesh,0.05
+BES,1,"Bonaire, Sint Eustatius and Saba",0.05
+AGO,1,Angola,0.05
+BHR,1,Bahrain,0.05
+DOM,1,Dominican Republic,0.05
+IDN,1,Indonesia,0.05
+HRV,1,Croatia,0.05
+JOR,1,Jordan,0.05
+JAM,1,Jamaica,0.05
+PAK,1,Pakistan,0.05
+PAN,1,Panama,0.05
+MCO,1,Monaco,0.05
+MNE,1,Montenegro,0.05
+MYS,1,Malaysia,0.05
+NGA,1,Nigeria,0.05
+PRT,1,Portugal,0.05
+PLW,1,Palau,0.05
+SGP,1,Singapore,0.05
+THA,1,Thailand,0.05
+TJK,1,Tajikistan,0.05
+TTO,1,Trinidad and Tobago,0.05
+VEN,1,Venezuela (Bolivarian Republic of),0.05
+ZMB,1,Zambia,0.05

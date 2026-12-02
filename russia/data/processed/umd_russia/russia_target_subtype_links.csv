@@ -1,0 +1,509 @@
+slug,event_subtype,year,period,event_type
+5d0b8cfe51f1ddb1,Message Manipulation,2014,Pre-invasion,Disruptive
+b343d7f2a4a12bd7,Exploitation of End Hosts,2014,Pre-invasion,Exploitive
+c36d9c3c05911a6f,Message Manipulation,2014,Pre-invasion,Mixed
+c36d9c3c05911a6f,Exploitation of End Hosts,2014,Pre-invasion,Mixed
+325d869b9c87959c,External Denial of Service,2014,Pre-invasion,Disruptive
+061c7a65f2cc6c71,Exploitation of Application Server,2015,Pre-invasion,Exploitive
+7a752dcb73a3767f,Exploitation of Application Server,2015,Pre-invasion,Exploitive
+74f5c3388fff4722,Exploitation of Application Server,2015,Pre-invasion,Exploitive
+590af33a428266e2,External Denial of Service,2015,Pre-invasion,Disruptive
+df67d1d11a72d889,Exploitation of Application Server,2015,Pre-invasion,Exploitive
+15a2b9a20ae310ca,External Denial of Service,2015,Pre-invasion,Disruptive
+6ce30d144ac0b142,Exploitation of End Hosts,2015,Pre-invasion,Exploitive
+5230bd669374046f,External Denial of Service,2015,Pre-invasion,Disruptive
+2030fd1c034e780b,External Denial of Service,2016,Pre-invasion,Disruptive
+e40951d48b9c35df,External Denial of Service,2016,Pre-invasion,Disruptive
+608e25a130fbcf18,External Denial of Service,2016,Pre-invasion,Disruptive
+cb596de3ca63c83a,External Denial of Service,2016,Pre-invasion,Disruptive
+cc2d7a1644e8d769,Message Manipulation,2016,Pre-invasion,Disruptive
+914105526375fcfe,Message Manipulation,2016,Pre-invasion,Disruptive
+350625020250df47,Exploitation of Application Server,2016,Pre-invasion,Exploitive
+b865cf077b6c940e,Exploitation of Application Server,2016,Pre-invasion,Exploitive
+b865cf077b6c940e,Exploitation of Data in Transit,2016,Pre-invasion,Exploitive
+24261f669ba44882,Message Manipulation,2016,Pre-invasion,Disruptive
+d6300f7062563c03,Message Manipulation,2016,Pre-invasion,Disruptive
+13b742d3b79fdf86,Exploitation of Application Server,2016,Pre-invasion,Exploitive
+ce9fdcd2774cc8ec,Exploitation of Application Server,2016,Pre-invasion,Exploitive
+aac7d03c3a0045bf,Exploitation of Application Server,2016,Pre-invasion,Exploitive
+6ec01d026e0fb88e,Exploitation of Application Server,2016,Pre-invasion,Exploitive
+9465d96341aacf74,Exploitation of Application Server,2016,Pre-invasion,Exploitive
+bef45f99239f5f6d,Exploitation of Application Server,2016,Pre-invasion,Exploitive
+21d8744181a76134,Exploitation of Application Server,2016,Pre-invasion,Exploitive
+7422bedde9b4e56c,Exploitation of Application Server,2016,Pre-invasion,Exploitive
+041226200055fff9,Exploitation of Application Server,2016,Pre-invasion,Exploitive
+ba9a13593b0b70e3,Exploitation of Application Server,2016,Pre-invasion,Exploitive
+3f853b42ca0e77ab,Exploitation of Application Server,2016,Pre-invasion,Exploitive
+669d3552839acafb,External Denial of Service,2016,Pre-invasion,Disruptive
+f50fecd98d271508,External Denial of Service,2016,Pre-invasion,Disruptive
+c0b6caa17300b7ae,External Denial of Service,2016,Pre-invasion,Disruptive
+a37676812cd13566,External Denial of Service,2016,Pre-invasion,Disruptive
+950db725fd56c186,Exploitation of Application Server,2016,Pre-invasion,Exploitive
+0a8b24aa17baf671,External Denial of Service,2016,Pre-invasion,Disruptive
+a87d80811e0895f4,Exploitation of Application Server,2016,Pre-invasion,Exploitive
+a707be2d642ca08f,Exploitation of Application Server,2016,Pre-invasion,Exploitive
+ad21fb6a0d58a446,Exploitation of Application Server,2016,Pre-invasion,Exploitive
+a2dc83095d93c4b2,External Denial of Service,2016,Pre-invasion,Disruptive
+306350f7d4f7e8a4,External Denial of Service,2016,Pre-invasion,Disruptive
+3fce3e7b73a22f97,Exploitation of Application Server,2017,Pre-invasion,Exploitive
+4dc5a551aec45971,External Denial of Service,2017,Pre-invasion,Disruptive
+31d3c731848a560a,Exploitation of Application Server,2017,Pre-invasion,Exploitive
+31d3c731848a560a,Exploitation of Sensors,2017,Pre-invasion,Exploitive
+9cbe9bff5d4ea97b,Data Attack,2017,Pre-invasion,Disruptive
+b53c8c918a9571a0,Data Attack,2017,Pre-invasion,Disruptive
+34d9f188097c05fe,Data Attack,2017,Pre-invasion,Disruptive
+a0d30a54250a761e,Data Attack,2017,Pre-invasion,Disruptive
+00b5cc79419d34cf,Data Attack,2017,Pre-invasion,Disruptive
+7d0dbf13267e8fa4,Data Attack,2017,Pre-invasion,Disruptive
+293b923cfc2369e8,External Denial of Service,2017,Pre-invasion,Disruptive
+c8a324da03dd28a5,Data Attack,2017,Pre-invasion,Disruptive
+4568284ba3358415,Exploitation of Application Server,2017,Pre-invasion,Exploitive
+4568284ba3358415,Exploitation of End Hosts,2017,Pre-invasion,Exploitive
+319c24b85d6f8773,Data Attack,2017,Pre-invasion,Disruptive
+62af6bb6842fbd7d,Data Attack,2017,Pre-invasion,Disruptive
+e809d9cb702c335c,Exploitation of End Hosts,2017,Pre-invasion,Exploitive
+034afcdb33ca12d4,Exploitation of Data in Transit,2017,Pre-invasion,Exploitive
+5988e82317a05bce,Data Attack,2018,Pre-invasion,Disruptive
+44e62698d9a8031a,Exploitation of Application Server,2018,Pre-invasion,Exploitive
+44e62698d9a8031a,Exploitation of End Hosts,2018,Pre-invasion,Exploitive
+44e62698d9a8031a,Exploitation of Sensors,2018,Pre-invasion,Exploitive
+eb94800e8697dec6,External Denial of Service,2018,Pre-invasion,Disruptive
+16e84f803f53cfd5,Exploitation of Application Server,2018,Pre-invasion,Exploitive
+6af6526d908e97b9,External Denial of Service,2018,Pre-invasion,Disruptive
+ab653f400e581823,External Denial of Service,2018,Pre-invasion,Disruptive
+20544bc3d0deaa4c,Message Manipulation,2018,Pre-invasion,Disruptive
+01e0ccf3bd5a6673,Exploitation of Network Infrastructure,2018,Pre-invasion,Exploitive
+b062f02fe4d816f5,Exploitation of Application Server,2018,Pre-invasion,Exploitive
+3eea0b7fd26f02df,Exploitation of Application Server,2018,Pre-invasion,Exploitive
+3eea0b7fd26f02df,Exploitation of End Hosts,2018,Pre-invasion,Exploitive
+b60186af874a28c9,Data Attack,2018,Pre-invasion,Disruptive
+b60186af874a28c9,External Denial of Service,2018,Pre-invasion,Disruptive
+4ab320b35f79c6cc,Data Attack,2018,Pre-invasion,Disruptive
+ded17d7afc7234e3,Exploitation of Application Server,2018,Pre-invasion,Exploitive
+15ced4012e104931,External Denial of Service,2019,Pre-invasion,Disruptive
+83260a9796c988f6,Data Attack,2019,Pre-invasion,Mixed
+83260a9796c988f6,Message Manipulation,2019,Pre-invasion,Mixed
+83260a9796c988f6,Exploitation of End Hosts,2019,Pre-invasion,Mixed
+2f6559323748888f,External Denial of Service,2019,Pre-invasion,Disruptive
+be6e2bcae42d8834,Data Attack,2019,Pre-invasion,Disruptive
+70c4589eef30d141,Exploitation of Application Server,2019,Pre-invasion,Exploitive
+ea51e03e69127b16,Message Manipulation,2019,Pre-invasion,Disruptive
+a90c487807f6ba51,Message Manipulation,2019,Pre-invasion,Disruptive
+fcaf7aa75173a41d,Exploitation of Application Server,2019,Pre-invasion,Exploitive
+68d04ed0c879f8e8,Physical Attack,2019,Pre-invasion,Disruptive
+964f6e6f4fe9e6aa,Exploitation of Application Server,2019,Pre-invasion,Exploitive
+a494b6ebdac6745a,Message Manipulation,2019,Pre-invasion,Mixed
+a494b6ebdac6745a,Exploitation of Application Server,2019,Pre-invasion,Mixed
+2375dbcb4bdcc27d,External Denial of Service,2019,Pre-invasion,Disruptive
+d464c8df63e42a14,Exploitation of Application Server,2019,Pre-invasion,Exploitive
+bb78fc1905b954fd,Exploitation of Application Server,2020,Pre-invasion,Exploitive
+b4d992004d7340e4,Exploitation of Application Server,2020,Pre-invasion,Exploitive
+4411d63ab8fb5f77,Exploitation of Application Server,2020,Pre-invasion,Exploitive
+fe42596149d20f35,Exploitation of Application Server,2020,Pre-invasion,Exploitive
+379d8da774c7580b,Message Manipulation,2020,Pre-invasion,Disruptive
+f93a50b7c9c87acf,Data Attack,2020,Pre-invasion,Disruptive
+cc8dd9487aaba413,Physical Attack,2020,Pre-invasion,Disruptive
+1bf7c65a06497c8b,Data Attack,2020,Pre-invasion,Mixed
+1bf7c65a06497c8b,Exploitation of Application Server,2020,Pre-invasion,Mixed
+df096e6fbcfadc73,Exploitation of Application Server,2020,Pre-invasion,Exploitive
+b13e844e845d1f18,Exploitation of Application Server,2021,Pre-invasion,Exploitive
+ac5501fb6512948c,Exploitation of Application Server,2021,Pre-invasion,Exploitive
+71344925a5768e2e,Exploitation of Application Server,2021,Pre-invasion,Exploitive
+e0fca51f12525156,Exploitation of Application Server,2021,Pre-invasion,Exploitive
+e2fcdd5a7260c250,External Denial of Service,2021,Pre-invasion,Disruptive
+a5577d48b5254e35,External Denial of Service,2021,Pre-invasion,Disruptive
+500d0e45a291589f,Message Manipulation,2021,Pre-invasion,Disruptive
+bf0af0d5f1bfbdec,Exploitation of End Hosts,2021,Pre-invasion,Exploitive
+d597f7cc4d45516d,Exploitation of Application Server,2021,Pre-invasion,Exploitive
+77cd5098492eef74,Message Manipulation,2022,Acute phase,Disruptive
+5e5915fe6a5c839d,External Denial of Service,2022,Acute phase,Disruptive
+0b0c5b296efc7571,External Denial of Service,2022,Acute phase,Disruptive
+3715f5695e2eb5f2,Exploitation of Application Server,2022,Acute phase,Exploitive
+013e2a70803d3fe3,External Denial of Service,2022,Acute phase,Disruptive
+23030304b64acaed,Message Manipulation,2022,Acute phase,Disruptive
+cca7eab677b90e2c,Data Attack,2022,Acute phase,Disruptive
+ad514c2aaf303f52,Undetermined,2022,Acute phase,Exploitive
+4791f1df8022b771,Undetermined,2022,Acute phase,Exploitive
+93cbc04541901cb7,Undetermined,2022,Acute phase,Exploitive
+38b87995b0c8033d,Message Manipulation,2022,Acute phase,Disruptive
+9eaa48b2329e3dca,Message Manipulation,2022,Acute phase,Disruptive
+74f185d7209e0862,Message Manipulation,2022,Acute phase,Disruptive
+6aaec1103a3f1a44,Message Manipulation,2022,Acute phase,Disruptive
+bc7e4b1f6a865b99,Message Manipulation,2022,Acute phase,Disruptive
+bbe8c0599618cd8e,Exploitation of Application Server,2022,Acute phase,Exploitive
+9adde05de8f50b06,Message Manipulation,2022,Acute phase,Disruptive
+a0c7135f4e92f0e3,Message Manipulation,2022,Acute phase,Disruptive
+c1f70c5b61e17178,Exploitation of Network Infrastructure,2022,Acute phase,Exploitive
+1f9a3e2fd2e20f95,Exploitation of Application Server,2022,Acute phase,Exploitive
+889094150daa031e,Undetermined,2022,Acute phase,Disruptive
+d6ff9ef528eca229,Exploitation of Sensors,2022,Acute phase,Exploitive
+413582f17528f6eb,Message Manipulation,2022,Acute phase,Disruptive
+7f410015aae53a33,Exploitation of Application Server,2022,Acute phase,Exploitive
+84a3e8c738170ba0,Exploitation of Application Server,2022,Acute phase,Exploitive
+c85e689aff479393,Exploitation of Application Server,2022,Acute phase,Exploitive
+fc7bc40e0bee28bf,Message Manipulation,2022,Acute phase,Disruptive
+4d55ea9a5eec958d,Message Manipulation,2022,Acute phase,Disruptive
+e20c6a5b2c0ff0d6,Message Manipulation,2022,Acute phase,Disruptive
+72d64e1ae5fc6ea3,Message Manipulation,2022,Acute phase,Disruptive
+7999c80ec82ffd6e,Message Manipulation,2022,Acute phase,Disruptive
+b7e64fe9d1602190,Message Manipulation,2022,Acute phase,Disruptive
+3caeda8c95c30b4b,Message Manipulation,2022,Acute phase,Disruptive
+50fc23e4e187a4fc,Exploitation of Application Server,2022,Acute phase,Exploitive
+787c13fb4bb0631f,Exploitation of Network Infrastructure,2022,Acute phase,Exploitive
+22fbaae327fdae2d,Data Attack,2022,Acute phase,Disruptive
+d541891ba34765b8,Data Attack,2022,Acute phase,Disruptive
+e8a75d9f59dcff06,Data Attack,2022,Acute phase,Disruptive
+f823ab1063446864,Data Attack,2022,Acute phase,Disruptive
+303247021533d2e8,Data Attack,2022,Acute phase,Disruptive
+3dc8aa3f2e4ade87,Message Manipulation,2022,Acute phase,Disruptive
+45050a55cbf637d8,Data Attack,2022,Acute phase,Disruptive
+20fc1df07b7d5b6a,Data Attack,2022,Acute phase,Disruptive
+d9f4ea76455ce629,Exploitation of Sensors,2022,Acute phase,Exploitive
+047229656c030007,Exploitation of Application Server,2022,Acute phase,Exploitive
+6c54a20814ed57d7,External Denial of Service,2022,Acute phase,Disruptive
+4433b516464e331e,External Denial of Service,2022,Acute phase,Disruptive
+17bc27b52ff1d53f,Exploitation of Application Server,2022,Acute phase,Exploitive
+7b8732191a970a18,Exploitation of Application Server,2022,Acute phase,Exploitive
+61f4279b106514b4,Exploitation of Sensors,2022,Acute phase,Exploitive
+3addc60d6071035d,Data Attack,2022,Acute phase,Disruptive
+766386a55f229b02,Message Manipulation,2022,Acute phase,Disruptive
+0cd2648d509ebf57,Exploitation of Application Server,2022,Acute phase,Exploitive
+b46f01c402afd44a,Message Manipulation,2022,Acute phase,Disruptive
+abda11eae5565e96,Exploitation of Application Server,2022,Acute phase,Exploitive
+14ec2501177b324a,Exploitation of End Hosts,2022,Acute phase,Exploitive
+1a6996dd63c52ae7,Data Attack,2022,Acute phase,Disruptive
+be707ec7f46e563d,Exploitation of Application Server,2022,Acute phase,Exploitive
+5ba31db0d651f98e,Message Manipulation,2022,Acute phase,Disruptive
+45b3c9f2d82c37f8,Undetermined,2022,Acute phase,Exploitive
+f59fca4a3044831b,External Denial of Service,2022,Acute phase,Disruptive
+ee08068122b324f4,Exploitation of Application Server,2022,Acute phase,Exploitive
+c9e4730af48d6636,External Denial of Service,2022,Acute phase,Disruptive
+3a78fd1526ed4051,External Denial of Service,2022,Acute phase,Disruptive
+41e38483a1ae0123,Data Attack,2022,Acute phase,Disruptive
+91de261224e1634a,Exploitation of Application Server,2022,Acute phase,Exploitive
+28e9fec498d85bf4,Undetermined,2022,Acute phase,Exploitive
+6643c994a1545bc5,External Denial of Service,2022,Acute phase,Disruptive
+774876cb4843d527,Data Attack,2022,Acute phase,Mixed
+774876cb4843d527,Exploitation of Application Server,2022,Acute phase,Mixed
+00fc2407ce671fde,Exploitation of Application Server,2022,Acute phase,Exploitive
+c1f36bc7a98522d9,Exploitation of Application Server,2022,Acute phase,Exploitive
+1c9278ac8a8f121b,Exploitation of Application Server,2022,Acute phase,Exploitive
+8b258d0bbf899166,Exploitation of Application Server,2022,Acute phase,Exploitive
+ded65c6387829058,Exploitation of End Hosts,2022,Acute phase,Exploitive
+07eceada55d2c028,Message Manipulation,2022,Acute phase,Disruptive
+8229fb19e8d67beb,Exploitation of Application Server,2022,Acute phase,Exploitive
+e5c25dbd29a57100,Exploitation of Application Server,2022,Acute phase,Exploitive
+206baf28acde6205,Exploitation of Application Server,2022,Acute phase,Exploitive
+eeb29d832b143311,Exploitation of End Hosts,2022,Acute phase,Exploitive
+0d6811457c169547,Exploitation of Application Server,2022,Acute phase,Exploitive
+19542eebac6f47c2,Exploitation of End Hosts,2022,Acute phase,Exploitive
+12ec49670beff896,External Denial of Service,2022,Acute phase,Disruptive
+92908a0180edae7b,Message Manipulation,2022,Acute phase,Disruptive
+5899a3dc3bebd3a0,Exploitation of Sensors,2022,Acute phase,Exploitive
+4ceee6a22d83a527,Message Manipulation,2022,Acute phase,Disruptive
+ac1fffe282613f7c,External Denial of Service,2022,Acute phase,Disruptive
+3bbf1011cafc0cc5,Exploitation of Application Server,2022,Acute phase,Exploitive
+9b5560612bcf9284,Exploitation of Application Server,2022,Acute phase,Exploitive
+65d8cb8ce03bf9c6,Exploitation of Application Server,2022,Acute phase,Exploitive
+2a73927c4c436aa6,Exploitation of Application Server,2022,Acute phase,Exploitive
+d9ff1031f64831d2,Exploitation of Application Server,2022,Acute phase,Exploitive
+6bfd7e6b9fe20165,Exploitation of Application Server,2022,Acute phase,Exploitive
+07efceb7bd2a17f8,Exploitation of Application Server,2022,Acute phase,Exploitive
+48e018486f681b22,Exploitation of Application Server,2022,Acute phase,Exploitive
+889dff49e36496d7,Exploitation of Application Server,2022,Acute phase,Exploitive
+82286f3a888d451f,Exploitation of Application Server,2022,Acute phase,Exploitive
+87e36ae2233ea225,Exploitation of Application Server,2022,Acute phase,Exploitive
+af8ddf9d11f38729,Exploitation of Application Server,2022,Acute phase,Exploitive
+e8a9ef11109242f3,Exploitation of Application Server,2022,Acute phase,Exploitive
+a5a6bcff48592dde,Exploitation of Application Server,2022,Acute phase,Exploitive
+a87913b67f0c079c,Exploitation of Application Server,2022,Acute phase,Exploitive
+bcd1a64d87f4307e,Exploitation of Application Server,2022,Acute phase,Exploitive
+abdcc4aa2e5674b3,Exploitation of Application Server,2022,Acute phase,Exploitive
+efb0227fef9ad429,Exploitation of Application Server,2022,Acute phase,Exploitive
+2c0948a4ba267989,Exploitation of Application Server,2022,Acute phase,Exploitive
+b997aa063773baa3,Exploitation of Application Server,2022,Acute phase,Exploitive
+0088adb23d162094,Exploitation of Application Server,2022,Acute phase,Exploitive
+1ed49df561616a8e,Exploitation of Application Server,2022,Acute phase,Exploitive
+4fab389decfa0d1a,Exploitation of Application Server,2022,Acute phase,Exploitive
+271370b012fdb653,Exploitation of Application Server,2022,Acute phase,Exploitive
+a9cb5bc37e5d0c84,Exploitation of Application Server,2022,Acute phase,Exploitive
+5ec47e2fdea968b8,External Denial of Service,2022,Acute phase,Disruptive
+0594c1ff25531a94,External Denial of Service,2022,Acute phase,Disruptive
+6aebac64f1c646c7,External Denial of Service,2022,Acute phase,Disruptive
+c7087c27e039ac88,Undetermined,2022,Acute phase,Exploitive
+eba56014bab8e9e1,External Denial of Service,2022,Acute phase,Disruptive
+e601be3d5c49bf12,Undetermined,2022,Acute phase,Exploitive
+e8d26c1dfd83c425,Undetermined,2022,Acute phase,Exploitive
+11c90ed8d87acae7,Exploitation of Application Server,2022,Acute phase,Exploitive
+3e43d118b8e6ff5b,Exploitation of Application Server,2022,Acute phase,Exploitive
+f20663b04a4d2da4,Exploitation of Application Server,2022,Acute phase,Exploitive
+20fcd2b13972a178,Exploitation of Application Server,2022,Acute phase,Exploitive
+b2c0ecd87776e579,Undetermined,2022,Acute phase,Exploitive
+f56328f5455e3a41,External Denial of Service,2022,Acute phase,Disruptive
+747b40c9af82764a,Exploitation of Application Server,2022,Acute phase,Exploitive
+a65c13b0f6846032,Undetermined,2022,Acute phase,Undetermined
+00486ce80f0870d3,Undetermined,2022,Acute phase,Undetermined
+ac654a12806eb536,Exploitation of Application Server,2022,Acute phase,Exploitive
+4945128fdeffa232,Exploitation of Application Server,2022,Acute phase,Exploitive
+c90800b05eb5c1cf,Exploitation of Application Server,2022,Acute phase,Exploitive
+8c38f6896492be53,Data Attack,2022,Acute phase,Disruptive
+9a0453c6479f5dac,Data Attack,2022,Acute phase,Mixed
+75179cdc9a893d5c,External Denial of Service,2022,Acute phase,Disruptive
+50ab39f349d541d4,Message Manipulation,2022,Acute phase,Disruptive
+46b588e13b7a8ec9,External Denial of Service,2022,Acute phase,Disruptive
+3526427913868b30,External Denial of Service,2022,Acute phase,Disruptive
+4e9ba538827449d6,External Denial of Service,2022,Acute phase,Disruptive
+2382ffa2a4911ed5,Message Manipulation,2022,Acute phase,Disruptive
+16699878d4a92a58,Exploitation of Application Server,2022,Acute phase,Exploitive
+ad8a2134bd0f8a71,External Denial of Service,2022,Acute phase,Disruptive
+2b1789c57e611dcd,Exploitation of Application Server,2022,Acute phase,Exploitive
+68c045b2ed38e9f6,External Denial of Service,2022,Acute phase,Disruptive
+1e5e63951ed8c865,External Denial of Service,2022,Acute phase,Disruptive
+2aa2ce8542f94d96,External Denial of Service,2022,Acute phase,Disruptive
+4bddd7f7e0dc6913,Exploitation of Application Server,2022,Acute phase,Exploitive
+d5fee3a203a3e222,External Denial of Service,2022,Acute phase,Mixed
+6e900eb872eb0ad7,Exploitation of Application Server,2022,Acute phase,Exploitive
+f6fb4334554de8e6,Exploitation of Application Server,2022,Acute phase,Exploitive
+d068081b88631ea7,External Denial of Service,2022,Acute phase,Disruptive
+8892a76e310a62d7,External Denial of Service,2022,Acute phase,Disruptive
+b84007012c4b7970,External Denial of Service,2022,Acute phase,Disruptive
+98836c3bb990b0e5,External Denial of Service,2022,Acute phase,Disruptive
+774c119b03a5ec03,Physical Attack,2022,Acute phase,Disruptive
+2a3d308b44828fc2,External Denial of Service,2022,Acute phase,Disruptive
+5e864bc659e06298,External Denial of Service,2022,Acute phase,Disruptive
+994bb6d8c5e2391d,Undetermined,2022,Acute phase,Exploitive
+6df18de77257967c,External Denial of Service,2022,Acute phase,Disruptive
+6ed9d977b3d01641,External Denial of Service,2022,Acute phase,Disruptive
+b0b279be054b6013,External Denial of Service,2022,Acute phase,Disruptive
+4688c75249678170,External Denial of Service,2022,Acute phase,Disruptive
+772b4b361dfe2da1,External Denial of Service,2022,Acute phase,Disruptive
+35d571e865fa54b6,External Denial of Service,2022,Acute phase,Disruptive
+f52deb555b516ba1,External Denial of Service,2022,Acute phase,Disruptive
+a8a0c7242d2029ba,External Denial of Service,2022,Acute phase,Disruptive
+ca10edaf0f60ae61,External Denial of Service,2022,Acute phase,Disruptive
+4b0f310d229be5e8,External Denial of Service,2022,Acute phase,Disruptive
+8540346f848fc521,External Denial of Service,2022,Acute phase,Disruptive
+9771568ae6715f11,External Denial of Service,2022,Acute phase,Disruptive
+1abf3e2bb9ac3af6,External Denial of Service,2022,Acute phase,Disruptive
+3ebf5948f1701626,External Denial of Service,2022,Acute phase,Disruptive
+a615c15e77a69e19,External Denial of Service,2022,Acute phase,Disruptive
+52bfbfbc852618d1,Undetermined,2022,Acute phase,Exploitive
+4f2158b56f6a7851,Undetermined,2022,Acute phase,Exploitive
+7df9dbb606d20c16,External Denial of Service,2022,Acute phase,Disruptive
+360757c1ee7ddaec,External Denial of Service,2022,Acute phase,Disruptive
+5e38b06c387ffb9a,External Denial of Service,2022,Acute phase,Disruptive
+e12427d588cf0413,External Denial of Service,2022,Acute phase,Disruptive
+1bdb1d36e5290dab,Exploitation of Application Server,2022,Acute phase,Exploitive
+02f0864d9bb514b3,Undetermined,2022,Acute phase,Exploitive
+04de681a2f724d42,Data Attack,2022,Acute phase,Mixed
+5c431e20e4accf9f,Physical Attack,2022,Acute phase,Disruptive
+aba33eeee551f938,Message Manipulation,2022,Acute phase,Disruptive
+1fec90c980d1aeec,External Denial of Service,2022,Acute phase,Disruptive
+5afa020e0bd834ac,External Denial of Service,2022,Acute phase,Disruptive
+b5484167cbac66f7,External Denial of Service,2022,Acute phase,Disruptive
+0f3977a447aa351d,Message Manipulation,2022,Acute phase,Disruptive
+5a378b828e7bf88e,External Denial of Service,2022,Acute phase,Disruptive
+674b6794ec035ee9,Message Manipulation,2022,Acute phase,Disruptive
+7d6e61b48edb9165,Message Manipulation,2022,Acute phase,Disruptive
+c2d5ee4eb2ea5803,External Denial of Service,2022,Acute phase,Disruptive
+811da4b2f9e2a27e,External Denial of Service,2022,Acute phase,Disruptive
+dc257a5a706b6cce,External Denial of Service,2022,Acute phase,Disruptive
+8e6faf96f8fb2ad5,External Denial of Service,2022,Acute phase,Disruptive
+f37e50a4410cef4f,External Denial of Service,2022,Acute phase,Disruptive
+3ea7838441bc7543,External Denial of Service,2022,Acute phase,Disruptive
+8ce62634b9b58e41,Exploitation of Application Server,2022,Acute phase,Exploitive
+9fb845ba121af5f3,Message Manipulation,2022,Acute phase,Disruptive
+fcd90f3d98e7d908,External Denial of Service,2022,Acute phase,Disruptive
+1b732e2837071b04,External Denial of Service,2022,Acute phase,Disruptive
+c17f210ae00b53b5,Exploitation of Application Server,2022,Acute phase,Exploitive
+85b9714be2bb4dca,Message Manipulation,2022,Acute phase,Disruptive
+e9ebfdc634dd3f22,External Denial of Service,2022,Acute phase,Disruptive
+eae15ddb7691cbbe,Exploitation of Application Server,2022,Acute phase,Exploitive
+fd1f0f4ccc8ea059,Undetermined,2022,Acute phase,Undetermined
+09b55a170729eba4,External Denial of Service,2022,Acute phase,Disruptive
+eeb840f80a99bebf,Undetermined,2022,Acute phase,Exploitive
+1222bf967c1a4426,External Denial of Service,2022,Acute phase,Disruptive
+1e01ec777ac87b6a,External Denial of Service,2022,Acute phase,Disruptive
+fceaa9fe6e95a6cf,External Denial of Service,2022,Acute phase,Disruptive
+416068f5a010fdd4,External Denial of Service,2022,Acute phase,Disruptive
+34041418786c80ff,Physical Attack,2022,Acute phase,Disruptive
+a154506b6b051f34,Data Attack,2022,Acute phase,Mixed
+d1baf14d449a626b,Undetermined,2022,Acute phase,Disruptive
+505fdcaca0ed1597,Undetermined,2022,Acute phase,Exploitive
+d47caca1425eefff,Exploitation of Application Server,2022,Acute phase,Mixed
+6b3dbfaf855b5c38,Exploitation of Application Server,2022,Acute phase,Exploitive
+4cc3891a9710441d,Exploitation of Application Server,2022,Acute phase,Exploitive
+9c43431a538f8b71,Exploitation of Application Server,2022,Acute phase,Exploitive
+78822a35ee276636,Exploitation of Application Server,2022,Acute phase,Exploitive
+f21244fd2e2ac6b9,Undetermined,2022,Acute phase,Exploitive
+7f1941b810a09142,External Denial of Service,2022,Acute phase,Disruptive
+e4b4fe123a489f67,Exploitation of Application Server,2022,Acute phase,Exploitive
+5ac8806d030c2dcf,Exploitation of Application Server,2022,Acute phase,Exploitive
+3011555da228e336,External Denial of Service,2022,Acute phase,Disruptive
+5edf71d1ff9e6a79,Exploitation of Application Server,2022,Acute phase,Exploitive
+5f321487305c9db7,External Denial of Service,2022,Acute phase,Disruptive
+f45e923ed75b82f1,External Denial of Service,2022,Acute phase,Disruptive
+fc8ede42080c1f81,Message Manipulation,2022,Acute phase,Disruptive
+c164511542c72ebb,Message Manipulation,2023,Prolonged war,Disruptive
+756c29626b05dd68,Exploitation of Application Server,2023,Prolonged war,Exploitive
+f942c5ef50d37642,Exploitation of Application Server,2023,Prolonged war,Exploitive
+ef5fe43a1a76a36d,External Denial of Service,2023,Prolonged war,Disruptive
+96c784bb5a91215e,Message Manipulation,2023,Prolonged war,Disruptive
+520cb04e4bb75837,Exploitation of End Hosts,2023,Prolonged war,Exploitive
+73693daa60e5962c,Exploitation of End Hosts,2023,Prolonged war,Exploitive
+5371bc9f8902133e,Exploitation of Application Server,2023,Prolonged war,Exploitive
+dbf9f1ea2fee1f20,Exploitation of Application Server,2023,Prolonged war,Exploitive
+4a4b045a0e22d54f,Exploitation of Application Server,2023,Prolonged war,Exploitive
+36299d637454df32,Exploitation of Application Server,2023,Prolonged war,Exploitive
+a3943895c35a6e91,Exploitation of Application Server,2023,Prolonged war,Exploitive
+b2f16b1a906dd945,Message Manipulation,2023,Prolonged war,Disruptive
+f00aba1339a60531,Physical Attack,2023,Prolonged war,Disruptive
+356007ac628ef4de,Data Attack,2023,Prolonged war,Mixed
+17d7274035299111,External Denial of Service,2023,Prolonged war,Disruptive
+51ad1a46a02b2a39,Data Attack,2023,Prolonged war,Mixed
+183e02c066d247df,Data Attack,2023,Prolonged war,Mixed
+1d1d27700fc0ece3,Message Manipulation,2023,Prolonged war,Disruptive
+04561d4ce4986548,Exploitation of End Hosts,2023,Prolonged war,Exploitive
+c9857e450348dde4,Undetermined,2023,Prolonged war,Exploitive
+8e7af71ba8000af2,External Denial of Service,2023,Prolonged war,Disruptive
+ab3b6f050046d615,Message Manipulation,2023,Prolonged war,Disruptive
+3bd9d242d3c2123b,Undetermined,2023,Prolonged war,Exploitive
+5f2b58347b3e45bc,Exploitation of Network Infrastructure,2023,Prolonged war,Exploitive
+c04747b3774fb66d,External Denial of Service,2023,Prolonged war,Disruptive
+506f27b025c634dc,Message Manipulation,2023,Prolonged war,Disruptive
+a958ab808ddd5ea9,Undetermined,2023,Prolonged war,Exploitive
+325aeeee5f083ea6,Exploitation of Application Server,2023,Prolonged war,Exploitive
+cc3941f94e650604,Undetermined,2023,Prolonged war,Exploitive
+d68a54562ee757c6,Exploitation of Application Server,2023,Prolonged war,Exploitive
+6bb562a683a98def,Exploitation of Application Server,2023,Prolonged war,Mixed
+b0778c00d1545ca7,Undetermined,2023,Prolonged war,Exploitive
+0fef552534bf3571,Undetermined,2023,Prolonged war,Exploitive
+1f2d989673c30fa6,External Denial of Service,2023,Prolonged war,Disruptive
+dff220f091b4ce87,Exploitation of Application Server,2023,Prolonged war,Exploitive
+20dd02d27dce8f8c,Physical Attack,2024,Prolonged war,Disruptive
+430028dee10aff28,Data Attack,2024,Prolonged war,Disruptive
+35efee7880672acc,Exploitation of Network Infrastructure,2024,Prolonged war,Exploitive
+060a6064ef093f81,Data Attack,2024,Prolonged war,Disruptive
+ea1304bf4b5116d6,Message Manipulation,2024,Prolonged war,Disruptive
+6fa6d3f14f307380,Message Manipulation,2024,Prolonged war,Mixed
+6fa6d3f14f307380,Exploitation of Application Server,2024,Prolonged war,Mixed
+9a749ac60d59d2b7,Exploitation of Application Server,2024,Prolonged war,Exploitive
+217427ccefeef93a,Undetermined,2024,Prolonged war,Disruptive
+b15ca04c87c8cafd,External Denial of Service,2024,Prolonged war,Disruptive
+e61bc8e67e55fa5f,External Denial of Service,2024,Prolonged war,Disruptive
+56b776b76113a7b9,Exploitation of Application Server,2024,Prolonged war,Exploitive
+ec9e01099c278b2e,Exploitation of Application Server,2024,Prolonged war,Exploitive
+ae7ef791388caff3,Exploitation of Application Server,2024,Prolonged war,Exploitive
+b823e9d726a68525,Data Attack,2024,Prolonged war,Disruptive
+9016f06fda573322,Exploitation of Sensors,2024,Prolonged war,Exploitive
+f18a098da20431ca,Undetermined,2024,Prolonged war,Exploitive
+71facf5e7e8bf96b,Undetermined,2024,Prolonged war,Disruptive
+7de04d7f67428699,External Denial of Service,2024,Prolonged war,Disruptive
+c92ea6718c4d4d5f,Data Attack,2024,Prolonged war,Disruptive
+ijxg5l4a99gbxxcx,External Denial of Service,2024,Prolonged war,Disruptive
+wqrt2b6c77jmkppf,External Denial of Service,2024,Prolonged war,Disruptive
+xpl94v7z88trqcxd,External Denial of Service,2024,Prolonged war,Disruptive
+mzyp6n3f44dsrtjf,External Denial of Service,2024,Prolonged war,Disruptive
+alwt1v9k66fhqryx,External Denial of Service,2024,Prolonged war,Disruptive
+vkqy2x5b33lmjptc,External Denial of Service,2024,Prolonged war,Disruptive
+dfl87k8z99tnmrpa,External Denial of Service,2024,Prolonged war,Disruptive
+bcwx3r2v55gqtzkh,External Denial of Service,2024,Prolonged war,Disruptive
+trpn5k1a22jmgfqx,External Denial of Service,2024,Prolonged war,Disruptive
+uc5t92wylu2z42ns,External Denial of Service,2024,Prolonged war,Disruptive
+z5wgfbbd5vemlhki,External Denial of Service,2024,Prolonged war,Disruptive
+ecm4owtdhk85954f,External Denial of Service,2024,Prolonged war,Disruptive
+bnmrfw41s3mckhmf,External Denial of Service,2024,Prolonged war,Disruptive
+k1kau1weqbfytvfz,External Denial of Service,2024,Prolonged war,Disruptive
+djf43zl14veibrff,Data Attack,2024,Prolonged war,Mixed
+djf43zl14veibrff,Exploitation of Application Server,2024,Prolonged war,Mixed
+9p1w079g823wq5cx,External Denial of Service,2024,Prolonged war,Disruptive
+d9eeed21b8e7fd24,Exploitation of Application Server,2024,Prolonged war,Exploitive
+5d3fbcdc889866d9,Message Manipulation,2024,Prolonged war,Disruptive
+49220d29cf89d935,Undetermined,2024,Prolonged war,Undetermined
+b27d5b9acff4ebd6,External Denial of Service,2024,Prolonged war,Disruptive
+8f5d27fa45524fc8,External Denial of Service,2024,Prolonged war,Disruptive
+5a698e293d1da459,Data Attack,2024,Prolonged war,Disruptive
+bl662z9xcg9p9zhd,Exploitation of End Hosts,2024,Prolonged war,Exploitive
+n1mo21xz3iem0npa,External Denial of Service,2024,Prolonged war,Disruptive
+a68b972c4a6c4422,External Denial of Service,2024,Prolonged war,Disruptive
+0dee4896a9929ba9,External Denial of Service,2024,Prolonged war,Disruptive
+85313212c88b67a2,Undetermined,2024,Prolonged war,Disruptive
+xhixa3jx12fzhyt9,External Denial of Service,2025,Prolonged war,Disruptive
+l30gpynypmsk4lfy,External Denial of Service,2025,Prolonged war,Disruptive
+00t7dyyplfrp8nta,External Denial of Service,2025,Prolonged war,Disruptive
+5881ebf2fbnfe2f1,Data Attack,2025,Prolonged war,Mixed
+5881ebf2fbnfe2f1,Exploitation of Application Server,2025,Prolonged war,Mixed
+b036da2886d9g209,Exploitation of Application Server,2025,Prolonged war,Exploitive
+2a466a69b40tuir7,Data Attack,2025,Prolonged war,Disruptive
+b1cba6ca2091f0dc,Data Attack,2025,Prolonged war,Mixed
+b1cba6ca2091f0dc,Exploitation of Application Server,2025,Prolonged war,Mixed
+d88fb6f465jfhxgm,Exploitation of Application Server,2025,Prolonged war,Exploitive
+n7b4v2x9m5q1r6t8,External Denial of Service,2025,Prolonged war,Disruptive
+5cffeyeknofr5350,Exploitation of Application Server,2025,Prolonged war,Mixed
+q7w9e3r5t1y8u2io,Exploitation of End Hosts,2025,Prolonged war,Exploitive
+z1x2c3v4b5n6m7l8,External Denial of Service,2025,Prolonged war,Disruptive
+s9e7v3a5s1t0p4l8,External Denial of Service,2025,Prolonged war,Disruptive
+a9m4n7b2x6c3v1z8,External Denial of Service,2025,Prolonged war,Disruptive
+k1u2r3g4a5n6t7l8,External Denial of Service,2025,Prolonged war,Disruptive
+r7m2x9k4d1q8v5tb,External Denial of Service,2025,Prolonged war,Disruptive
+b81a6f3c9e2d4a07,Exploitation of End Hosts,2025,Prolonged war,Exploitive
+d27f9b5e3a6c1f84,Exploitation of End Hosts,2025,Prolonged war,Exploitive
+e65b2d9a4f3c8e17,Exploitation of End Hosts,2025,Prolonged war,Exploitive
+e9c2a5d7f1b43018,Data Attack,2025,Prolonged war,Mixed
+e9c2a5d7f1b43018,Exploitation of Application Server,2025,Prolonged war,Mixed
+d9f3a7c21b5e4f18,Data Attack,2024,Prolonged war,Disruptive
+a9c1f3e7b4d2h5j6,Data Attack,2025,Prolonged war,Disruptive
+9c8d7e6f5a4b3012,External Denial of Service,2025,Prolonged war,Disruptive
+9c8d7e6f5a4b3012,Message Manipulation,2025,Prolonged war,Disruptive
+c3e8a1f4b9d7025f,External Denial of Service,2025,Prolonged war,Disruptive
+9e1b7a3c5d2f0846,External Denial of Service,2025,Prolonged war,Disruptive
+d321f2a3b4c5d6e7,External Denial of Service,2025,Prolonged war,Disruptive
+b7n1c9a3d5f4026b,Undetermined,2025,Prolonged war,Disruptive
+jkh1d2c3b4a59687,Undetermined,2025,Prolonged war,Undetermined
+9a7c3e1b5d2f4086,External Denial of Service,2025,Prolonged war,Disruptive
+n5f7d2a8k1b9e3r6,External Denial of Service,2025,Prolonged war,Disruptive
+f6a2d9c3b1e4g8h7,External Denial of Service,2025,Prolonged war,Disruptive
+c5e8d3a1b4f7e9c2,External Denial of Service,2025,Prolonged war,Disruptive
+a7f5c2e94b6d3f18,External Denial of Service,2025,Prolonged war,Disruptive
+c4m8t1x7v2p9r5k0,External Denial of Service,2025,Prolonged war,Disruptive
+q8t4m2x9v1c7r3p6,Data Attack,2025,Prolonged war,Disruptive
+r6c1v9m5x3p7t2k8,Internal Denial of Service,2025,Prolonged war,Disruptive
+z8c3p1m7v5x9r2t6,External Denial of Service,2025,Prolonged war,Disruptive
+z4c1v8m3p7x2r9k5,External Denial of Service,2025,Prolonged war,Disruptive
+m2x7c4p1v9k3r8t5,External Denial of Service,2025,Prolonged war,Disruptive
+a4f9b3d7e2c1f6a0,Exploitation of Application Server,2025,Prolonged war,Exploitive
+a3f9d2b7c5e1f406,External Denial of Service,2025,Prolonged war,Disruptive
+c5a9d7b2e1f34680,External Denial of Service,2025,Prolonged war,Disruptive
+f6b3e9a2c7d1p4t8,External Denial of Service,2025,Prolonged war,Disruptive
+x8p3r9t2m6k4b1f7,External Denial of Service,2025,Prolonged war,Disruptive
+a47c9bd1e2f53fa6,External Denial of Service,2025,Prolonged war,Disruptive
+r7p4t2m9n8x1c3a5,Data Attack,2025,Prolonged war,Disruptive
+n4r6a7t1m8b3p9x5,Data Attack,2025,Prolonged war,Disruptive
+n8r5a1m9t3b2x6v4,Data Attack,2025,Prolonged war,Disruptive
+t2r7a9m3n4b5x8p6,Internal Denial of Service,2025,Prolonged war,Disruptive
+t7r6m1a9n5b8x3p2,Exploitation of End Hosts,2025,Prolonged war,Exploitive
+r7n1m2a5t9b8x3v4,External Denial of Service,2025,Prolonged war,Disruptive
+g7r2d9m3x5q8j1z4,External Denial of Service,2025,Prolonged war,Disruptive
+d62f9c1a4b8e7f2d,External Denial of Service,2025,Prolonged war,Disruptive
+e2t7r9a4m5n1b8x3,Data Attack,2025,Prolonged war,Disruptive
+z5r1a9t3m6n2b7x4,Exploitation of Application Server,2025,Prolonged war,Exploitive
+4a7f12c9b3e8d6f0,Exploitation of Application Server,2025,Prolonged war,Exploitive
+r4x8m1c7p5v2k9t3,External Denial of Service,2025,Prolonged war,Disruptive
+ba5fdf11e8b87207,External Denial of Service,2025,Prolonged war,Disruptive
+r3v8k1p6x2d9n4t7,Data Attack,2025,Prolonged war,Disruptive
+x9a3f7b1c6d2e4g8,Internal Denial of Service,2025,Prolonged war,Disruptive
+d5h2b9c4f1g7a3e8,External Denial of Service,2025,Prolonged war,Disruptive
+d3f7b91ac4e02b8f,External Denial of Service,2025,Prolonged war,Disruptive
+1e6b3c9a0f2d7b54,External Denial of Service,2025,Prolonged war,Disruptive
+1b7e2548a0f3c6d9,External Denial of Service,2025,Prolonged war,Disruptive
+y47e1a9f0d3b6e54,Data Attack,2025,Prolonged war,Mixed
+5e2f9a1c7b3d4f80,External Denial of Service,2025,Prolonged war,Disruptive
+a1c7e2b4985f3d0b,External Denial of Service,2025,Prolonged war,Disruptive
+3f69d8250e4bc1a7,External Denial of Service,2025,Prolonged war,Disruptive
+2afb8395ce0147d6,External Denial of Service,2025,Prolonged war,Disruptive
+a4d1b6c3e90872ff,External Denial of Service,2025,Prolonged war,Disruptive
+74c3e1a9f0d5286b,External Denial of Service,2025,Prolonged war,Disruptive
+f2c9e1a4b6d7g8h9,Exploitation of End Hosts,2025,Prolonged war,Exploitive
+g1u2r3c4r5i6m7a8,Exploitation of Application Server,2025,Prolonged war,Exploitive
+a1d9x4z7q2w8b5j3,External Denial of Service,2025,Prolonged war,Disruptive
+fowpfmy2zq2wpafi,Exploitation of End Hosts,2025,Prolonged war,Exploitive
