@@ -1,0 +1,19 @@
+factor,factor_label,outcome,outcome_label,n,spearman_rho,absolute_rho
+gdp_per_capita_usd,GDP per capita (current US$),incident_count,Annual incident count,12,0.5157926487795403,0.5157926487795403
+gdp_growth_pct,GDP growth (%),incident_count,Annual incident count,12,0.16842208939740091,0.16842208939740091
+unemployment_rate_pct,Unemployment (%),incident_count,Annual incident count,12,-0.6947411187642788,0.6947411187642788
+labor_participation_pct,Labour force participation (%),incident_count,Annual incident count,12,-0.3824584946732647,0.3824584946732647
+new_business_density,New business density,incident_count,Annual incident count,11,-0.315071777834284,0.315071777834284
+industry_gdp_pct,Industry (% of GDP),incident_count,Annual incident count,12,0.2561419276252139,0.2561419276252139
+services_gdp_pct,Services (% of GDP),incident_count,Annual incident count,12,0.42807281055172736,0.42807281055172736
+internet_users_pct,Internet users (%),incident_count,Annual incident count,11,0.6575411015672014,0.6575411015672014
+broadband_per_100,Fixed broadband per 100,incident_count,Annual incident count,11,0.6666736168667458,0.6666736168667458
+gdp_per_capita_usd,GDP per capita (current US$),incident_rate_per_100k,"Incident rate per 100,000",12,0.5244755244755246,0.5244755244755246
+gdp_growth_pct,GDP growth (%),incident_rate_per_100k,"Incident rate per 100,000",12,0.20979020979020982,0.20979020979020982
+unemployment_rate_pct,Unemployment (%),incident_rate_per_100k,"Incident rate per 100,000",12,-0.7062937062937064,0.7062937062937064
+labor_participation_pct,Labour force participation (%),incident_rate_per_100k,"Incident rate per 100,000",12,-0.34965034965034975,0.34965034965034975
+new_business_density,New business density,incident_rate_per_100k,"Incident rate per 100,000",11,-0.30000000000000004,0.30000000000000004
+industry_gdp_pct,Industry (% of GDP),incident_rate_per_100k,"Incident rate per 100,000",12,0.2797202797202798,0.2797202797202798
+services_gdp_pct,Services (% of GDP),incident_rate_per_100k,"Incident rate per 100,000",12,0.4055944055944056,0.4055944055944056
+internet_users_pct,Internet users (%),incident_rate_per_100k,"Incident rate per 100,000",11,0.6545454545454547,0.6545454545454547
+broadband_per_100,Fixed broadband per 100,incident_rate_per_100k,"Incident rate per 100,000",11,0.6636363636363638,0.6636363636363638

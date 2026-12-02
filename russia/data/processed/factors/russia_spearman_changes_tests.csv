@@ -1,0 +1,10 @@
+factor,factor_label,n,spearman_rho,p_value,p_adjusted_bh,significant_raw,significant_bh
+gdp_per_capita_usd,GDP per capita (current US$),11,0.4909090909090909,0.12520440713849548,0.5698311748962814,False,False
+gdp_growth_pct,GDP growth (%),11,-0.4272727272727273,0.18994372496542714,0.5698311748962814,False,False
+unemployment_rate_pct,Unemployment (%),11,-0.09090909090909091,0.7903727377532903,0.9576852410216187,False,False
+labor_participation_pct,Labour force participation (%),11,-0.02727272727272728,0.9365584481926121,0.9576852410216187,False,False
+new_business_density,New business density,10,0.5151515151515151,0.1275528697032343,0.5698311748962814,False,False
+industry_gdp_pct,Industry (% of GDP),11,-0.018181818181818184,0.9576852410216187,0.9576852410216187,False,False
+services_gdp_pct,Services (% of GDP),11,0.045454545454545456,0.8944269969053026,0.9576852410216187,False,False
+internet_users_pct,Internet users (%),10,-0.0303030303030303,0.9337729580941466,0.9576852410216187,False,False
+broadband_per_100,Fixed broadband per 100,10,-0.23636363636363633,0.5108853175152003,0.9576852410216187,False,False

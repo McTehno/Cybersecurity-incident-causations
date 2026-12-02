@@ -1,0 +1,10 @@
+factor,indicator,available,missing,availability_pct,missing_years
+gdp_per_capita_usd,GDP per capita (current US$),12,0,100.0,None
+gdp_growth_pct,GDP growth (%),12,0,100.0,None
+unemployment_rate_pct,Unemployment (%),12,0,100.0,None
+labor_participation_pct,Labour force participation (%),12,0,100.0,None
+new_business_density,New business density,11,1,91.66666666666666,2025
+industry_gdp_pct,Industry (% of GDP),12,0,100.0,None
+services_gdp_pct,Services (% of GDP),12,0,100.0,None
+internet_users_pct,Internet users (%),11,1,91.66666666666666,2025
+broadband_per_100,Fixed broadband per 100,11,1,91.66666666666666,2025

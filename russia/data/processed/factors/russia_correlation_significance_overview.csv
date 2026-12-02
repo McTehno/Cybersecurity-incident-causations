@@ -1,0 +1,5 @@
+scenario,tests,n_min,n_max,significant_raw,significant_bh
+Annual levels,9,11,12,3,0
+Annual changes,9,10,11,0,0
+Annual levels excluding 2022,9,10,11,2,0
+Annual changes excluding transitions involving 2022,9,8,9,1,0
