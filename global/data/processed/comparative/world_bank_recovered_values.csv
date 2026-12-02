@@ -1,0 +1,12 @@
+country_iso3,year,indicator,value,source
+USA,2022,industry_gdp_pct,,World Bank API
+USA,2023,industry_gdp_pct,,World Bank API
+USA,2024,industry_gdp_pct,,World Bank API
+USA,2022,services_gdp_pct,,World Bank API
+USA,2023,services_gdp_pct,,World Bank API
+USA,2024,services_gdp_pct,,World Bank API
+CAN,2023,industry_gdp_pct,,World Bank API
+CAN,2024,industry_gdp_pct,,World Bank API
+CAN,2023,services_gdp_pct,,World Bank API
+CAN,2024,services_gdp_pct,,World Bank API
+JPN,2024,broadband_per_100,,World Bank API
