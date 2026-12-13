@@ -1,0 +1,109 @@
+country,sector,year,sector_employment,country_employment
+USA,Public Administration,2022,5792.082,158291.136
+USA,Public Administration,2023,6149.68,161036.522
+USA,Public Administration,2024,6407.484,161345.53
+USA,Information,2022,6889.796,158291.136
+USA,Information,2023,6883.354,161036.522
+USA,Information,2024,6687.441,161345.53
+USA,Finance and Insurance,2022,8108.887,158291.136
+USA,Finance and Insurance,2023,8117.368,161036.522
+USA,Finance and Insurance,2024,8161.567,161345.53
+USA,Health Care and Social Assistance,2022,22065.514,158291.136
+USA,Health Care and Social Assistance,2023,22929.597,161036.522
+USA,Health Care and Social Assistance,2024,23394.51,161345.53
+USA,Educational Services,2022,13853.042,158291.136
+USA,Educational Services,2023,14024.22,161036.522
+USA,Educational Services,2024,14287.964,161345.53
+USA,Manufacturing,2022,15848.826,158291.136
+USA,Manufacturing,2023,16266.665,161036.522
+USA,Manufacturing,2024,15718.489,161345.53
+USA,Transportation and Warehousing,2022,10765.262,158291.136
+USA,Transportation and Warehousing,2023,10478.858,161036.522
+USA,Transportation and Warehousing,2024,10327.011,161345.53
+USA,Utilities,2022,2121.353,158291.136
+USA,Utilities,2023,2233.934,161036.522
+USA,Utilities,2024,2236.7,161345.53
+USA,"Professional, Scientific, and Technical Services",2022,9389.598,158291.136
+USA,"Professional, Scientific, and Technical Services",2023,9625.049,161036.522
+USA,"Professional, Scientific, and Technical Services",2024,9818.853,161345.53
+GBR,Public Administration,2022,2560.525,32708.821
+GBR,Public Administration,2023,2695.769,33013.939
+GBR,Public Administration,2024,2602.288,33388.077
+GBR,Information,2022,1673.16,32708.821
+GBR,Information,2023,1688.026,33013.939
+GBR,Information,2024,1650.148,33388.077
+GBR,Finance and Insurance,2022,1413.035,32708.821
+GBR,Finance and Insurance,2023,1489.451,33013.939
+GBR,Finance and Insurance,2024,1464.373,33388.077
+GBR,Health Care and Social Assistance,2022,4542.907,32708.821
+GBR,Health Care and Social Assistance,2023,4566.507,33013.939
+GBR,Health Care and Social Assistance,2024,4867.883,33388.077
+GBR,Educational Services,2022,3414.42,32708.821
+GBR,Educational Services,2023,3380.397,33013.939
+GBR,Educational Services,2024,3512.403,33388.077
+GBR,Manufacturing,2022,2709.226,32708.821
+GBR,Manufacturing,2023,2587.85,33013.939
+GBR,Manufacturing,2024,2717.095,33388.077
+GBR,Transportation and Warehousing,2022,1602.428,32708.821
+GBR,Transportation and Warehousing,2023,1613.593,33013.939
+GBR,Transportation and Warehousing,2024,1633.419,33388.077
+GBR,Utilities,2022,439.415,32708.821
+GBR,Utilities,2023,419.218,33013.939
+GBR,Utilities,2024,436.793,33388.077
+GBR,"Professional, Scientific, and Technical Services",2022,2772.97,32708.821
+GBR,"Professional, Scientific, and Technical Services",2023,2988.184,33013.939
+GBR,"Professional, Scientific, and Technical Services",2024,2921.765,33388.077
+DEU,Public Administration,2022,3121.598,41762.199
+DEU,Public Administration,2023,3117.571,42613.231
+DEU,Public Administration,2024,3061.585,42824.198
+DEU,Information,2022,1625.853,41762.199
+DEU,Information,2023,1681.276,42613.231
+DEU,Information,2024,1751.959,42824.198
+DEU,Finance and Insurance,2022,1294.088,41762.199
+DEU,Finance and Insurance,2023,1345.92,42613.231
+DEU,Finance and Insurance,2024,1333.518,42824.198
+DEU,Health Care and Social Assistance,2022,5760.334,41762.199
+DEU,Health Care and Social Assistance,2023,5956.854,42613.231
+DEU,Health Care and Social Assistance,2024,6164.002,42824.198
+DEU,Educational Services,2022,2807.773,41762.199
+DEU,Educational Services,2023,2877.12,42613.231
+DEU,Educational Services,2024,2925.485,42824.198
+DEU,Manufacturing,2022,7893.4,41762.199
+DEU,Manufacturing,2023,7766.947,42613.231
+DEU,Manufacturing,2024,7791.956,42824.198
+DEU,Transportation and Warehousing,2022,2009.35,41762.199
+DEU,Transportation and Warehousing,2023,2031.197,42613.231
+DEU,Transportation and Warehousing,2024,2127.428,42824.198
+DEU,Utilities,2022,632.386,41762.199
+DEU,Utilities,2023,664.8900000000001,42613.231
+DEU,Utilities,2024,711.4449999999999,42824.198
+DEU,"Professional, Scientific, and Technical Services",2022,2315.582,41762.199
+DEU,"Professional, Scientific, and Technical Services",2023,2388.769,42613.231
+DEU,"Professional, Scientific, and Technical Services",2024,2357.075,42824.198
+POL,Public Administration,2022,1127.049,16866.274
+POL,Public Administration,2023,1196.021,17099.943
+POL,Public Administration,2024,1241.418,17332.958
+POL,Information,2022,490.135,16866.274
+POL,Information,2023,603.375,17099.943
+POL,Information,2024,670.739,17332.958
+POL,Finance and Insurance,2022,392.61,16866.274
+POL,Finance and Insurance,2023,434.774,17099.943
+POL,Finance and Insurance,2024,462.486,17332.958
+POL,Health Care and Social Assistance,2022,1136.734,16866.274
+POL,Health Care and Social Assistance,2023,1159.721,17099.943
+POL,Health Care and Social Assistance,2024,1184.92,17332.958
+POL,Educational Services,2022,1294.133,16866.274
+POL,Educational Services,2023,1356.768,17099.943
+POL,Educational Services,2024,1377.463,17332.958
+POL,Manufacturing,2022,3266.411,16866.274
+POL,Manufacturing,2023,3196.215,17099.943
+POL,Manufacturing,2024,3300.87,17332.958
+POL,Transportation and Warehousing,2022,1099.795,16866.274
+POL,Transportation and Warehousing,2023,1109.481,17099.943
+POL,Transportation and Warehousing,2024,1168.256,17332.958
+POL,Utilities,2022,379.48400000000004,16866.274
+POL,Utilities,2023,367.271,17099.943
+POL,Utilities,2024,364.59000000000003,17332.958
+POL,"Professional, Scientific, and Technical Services",2022,701.89,16866.274
+POL,"Professional, Scientific, and Technical Services",2023,757.238,17099.943
+POL,"Professional, Scientific, and Technical Services",2024,816.439,17332.958

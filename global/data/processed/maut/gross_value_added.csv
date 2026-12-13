@@ -1,0 +1,109 @@
+country,sector,year,sector_gva,country_gva
+USA,Public Administration,2022,1968130,25085440
+USA,Public Administration,2023,2067860,26853130
+USA,Public Administration,2024,2204760,28373110
+USA,Information,2022,1784790,25085440
+USA,Information,2023,1952300,26853130
+USA,Information,2024,2120820,28373110
+USA,Finance and Insurance,2022,1943700,25085440
+USA,Finance and Insurance,2023,2222530,26853130
+USA,Finance and Insurance,2024,2388290,28373110
+USA,Health Care and Social Assistance,2022,1851330,25085440
+USA,Health Care and Social Assistance,2023,2006810,26853130
+USA,Health Care and Social Assistance,2024,2170950,28373110
+USA,Educational Services,2022,1254380,25085440
+USA,Educational Services,2023,1335490,26853130
+USA,Educational Services,2024,1426710,28373110
+USA,Manufacturing,2022,2670850,25085440
+USA,Manufacturing,2023,2804920,26853130
+USA,Manufacturing,2024,2898380,28373110
+USA,Transportation and Warehousing,2022,947190,25085440
+USA,Transportation and Warehousing,2023,973110,26853130
+USA,Transportation and Warehousing,2024,1015540,28373110
+USA,Utilities,2022,477580,25085440
+USA,Utilities,2023,524870,26853130
+USA,Utilities,2024,530250,28373110
+USA,"Professional, Scientific, and Technical Services",2022,2040090,25085440
+USA,"Professional, Scientific, and Technical Services",2023,2178780,26853130
+USA,"Professional, Scientific, and Technical Services",2024,2318660,28373110
+GBR,Public Administration,2022,112736,2331901
+GBR,Public Administration,2023,122587,2511293
+GBR,Public Administration,2024,133243,2622579
+GBR,Information,2022,156162,2331901
+GBR,Information,2023,162962,2511293
+GBR,Information,2024,172576,2622579
+GBR,Finance and Insurance,2022,204201,2331901
+GBR,Finance and Insurance,2023,203933,2511293
+GBR,Finance and Insurance,2024,213057,2622579
+GBR,Health Care and Social Assistance,2022,182858,2331901
+GBR,Health Care and Social Assistance,2023,202835,2511293
+GBR,Health Care and Social Assistance,2024,221395,2622579
+GBR,Educational Services,2022,136192,2331901
+GBR,Educational Services,2023,145244,2511293
+GBR,Educational Services,2024,153311,2622579
+GBR,Manufacturing,2022,192925,2331901
+GBR,Manufacturing,2023,217405,2511293
+GBR,Manufacturing,2024,226785,2622579
+GBR,Transportation and Warehousing,2022,80858,2331901
+GBR,Transportation and Warehousing,2023,86891,2511293
+GBR,Transportation and Warehousing,2024,94585,2622579
+GBR,Utilities,2022,62475,2331901
+GBR,Utilities,2023,101940,2511293
+GBR,Utilities,2024,79037,2622579
+GBR,"Professional, Scientific, and Technical Services",2022,202020,2331901
+GBR,"Professional, Scientific, and Technical Services",2023,218619,2511293
+GBR,"Professional, Scientific, and Technical Services",2024,227155,2622579
+DEU,Public Administration,2022,221904,3613110
+DEU,Public Administration,2023,237168,3888686
+DEU,Public Administration,2024,249965,3979644
+DEU,Information,2022,168320,3613110
+DEU,Information,2023,187001,3888686
+DEU,Information,2024,187796,3979644
+DEU,Finance and Insurance,2022,135598,3613110
+DEU,Finance and Insurance,2023,149300,3888686
+DEU,Finance and Insurance,2024,152074,3979644
+DEU,Health Care and Social Assistance,2022,303844,3613110
+DEU,Health Care and Social Assistance,2023,317382,3888686
+DEU,Health Care and Social Assistance,2024,339849,3979644
+DEU,Educational Services,2022,171257,3613110
+DEU,Educational Services,2023,181564,3888686
+DEU,Educational Services,2024,188822,3979644
+DEU,Manufacturing,2022,731784,3613110
+DEU,Manufacturing,2023,792263,3888686
+DEU,Manufacturing,2024,793156,3979644
+DEU,Transportation and Warehousing,2022,180646,3613110
+DEU,Transportation and Warehousing,2023,169196,3888686
+DEU,Transportation and Warehousing,2024,186052,3979644
+DEU,Utilities,2022,90391,3613110
+DEU,Utilities,2023,145559,3888686
+DEU,Utilities,2024,131890,3979644
+DEU,"Professional, Scientific, and Technical Services",2022,247287,3613110
+DEU,"Professional, Scientific, and Technical Services",2023,265099,3888686
+DEU,"Professional, Scientific, and Technical Services",2024,276375,3979644
+POL,Public Administration,2022,144495,2766246
+POL,Public Administration,2023,166976,3085935
+POL,Public Administration,2024,198104,3265313
+POL,Information,2022,138648,2766246
+POL,Information,2023,152304,3085935
+POL,Information,2024,164653,3265313
+POL,Finance and Insurance,2022,144705,2766246
+POL,Finance and Insurance,2023,157724,3085935
+POL,Finance and Insurance,2024,175252,3265313
+POL,Health Care and Social Assistance,2022,138026,2766246
+POL,Health Care and Social Assistance,2023,158903,3085935
+POL,Health Care and Social Assistance,2024,181939,3265313
+POL,Educational Services,2022,120117,2766246
+POL,Educational Services,2023,134960,3085935
+POL,Educational Services,2024,168661,3265313
+POL,Manufacturing,2022,547341,2766246
+POL,Manufacturing,2023,596234,3085935
+POL,Manufacturing,2024,565097,3265313
+POL,Transportation and Warehousing,2022,180265,2766246
+POL,Transportation and Warehousing,2023,219271,3085935
+POL,Transportation and Warehousing,2024,241350,3265313
+POL,Utilities,2022,122126,2766246
+POL,Utilities,2023,144052,3085935
+POL,Utilities,2024,139615,3265313
+POL,"Professional, Scientific, and Technical Services",2022,144731,2766246
+POL,"Professional, Scientific, and Technical Services",2023,174386,3085935
+POL,"Professional, Scientific, and Technical Services",2024,180314,3265313
