@@ -1,0 +1,53 @@
+name: CyberGlobe
+on:
+  pull_request:
+    branches: [main]
+    paths: ['cyber-globe/**', '.github/workflows/deploy-cyber-globe.yml']
+  push:
+    branches: [main]
+    paths: ['cyber-globe/**', '.github/workflows/deploy-cyber-globe.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: cyber-globe
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: cyber-globe/package-lock.json
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run build
+      - run: test -s dist/data/geography/countries-globe.geojson
+      - uses: actions/upload-pages-artifact@v5
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        with:
+          path: cyber-globe/dist
+
+  deploy:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    concurrency:
+      group: github-pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/configure-pages@v6
+      - id: deployment
+        uses: actions/deploy-pages@v5

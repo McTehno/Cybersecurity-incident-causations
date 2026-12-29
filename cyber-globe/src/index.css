@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@import "@fontsource-variable/inter";
+@import "@fontsource-variable/space-grotesk";
+
+@import "./styles/theme.css";
+@import "./styles/typography.css";
+@import "./styles/globals.css";
+@import "./styles/animations.css";
