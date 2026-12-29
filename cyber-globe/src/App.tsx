@@ -1,9 +1,5 @@
-function App() {
-  return (
-    <main className="app">
-      <h1>CyberGlobe</h1>
-    </main>
-  )
-}
+import Dashboard from './pages/Dashboard/Dashboard'
 
-export default App
+export default function App() {
+  return <Dashboard />
+}
