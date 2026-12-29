@@ -1,0 +1,110 @@
+:root {
+  color-scheme: dark;
+
+  /* Backgrounds */
+  --color-background: #080611;
+  --color-background-secondary: #0e0b1a;
+
+  /* Surfaces */
+  --color-surface: #151025;
+  --color-surface-hover: #211831;
+  --color-surface-active: #2c2042;
+  --color-surface-overlay: rgb(21 16 37 / 88%);
+
+  /* Borders */
+  --color-border: #342849;
+  --color-border-subtle: #251d36;
+  --color-border-strong: #594176;
+
+  /* Text */
+  --color-text: #f5f3ff;
+  --color-text-secondary: #b4aec6;
+  --color-text-muted: #938ba8;
+
+  /* Brand */
+  --color-primary: #a78bfa;
+  --color-primary-hover: #c4b5fd;
+  --color-primary-active: #8b5cf6;
+  --color-accent: #2dd4bf;
+  --color-accent-hover: #5eead4;
+
+  /* Semantic colors */
+  --color-success: #4ade80;
+  --color-warning: #fbbf24;
+  --color-error: #f87171;
+  --color-info: #60a5fa;
+
+  /* Globe */
+  --color-globe-ocean: #090b20;
+  --color-globe-border: #d8b4fe;
+  --color-globe-atmosphere: #a855f7;
+  --color-globe-selected: var(--color-accent);
+  --color-globe-no-data: #302940;
+
+  /* Sequential data visualization palette */
+  --color-data-1: #ede9fe;
+  --color-data-2: #d8b4fe;
+  --color-data-3: #c084fc;
+  --color-data-4: #a855f7;
+  --color-data-5: #9333ea;
+  --color-data-6: #6b21a8;
+
+  /* Categorical data visualization palette */
+  --color-chart-1: var(--color-primary);
+  --color-chart-2: var(--color-accent);
+  --color-chart-3: #60a5fa;
+  --color-chart-4: #f472b6;
+  --color-chart-5: #fbbf24;
+  --color-chart-6: #4ade80;
+
+  /* Spacing */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+
+  /* Border radius */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 8px rgb(0 0 0 / 15%);
+  --shadow-md: 0 8px 24px rgb(0 0 0 / 25%);
+  --shadow-lg: 0 16px 48px rgb(0 0 0 / 35%);
+  --shadow-glow: 0 0 24px rgb(167 139 250 / 15%);
+
+  /* Effects */
+  --blur-panel: 16px;
+  --blur-overlay: 24px;
+
+  /* Layout */
+  --header-height: 64px;
+  --sidebar-width: 288px;
+  --statistics-panel-width: 360px;
+  --timeline-height: 88px;
+  --control-size: 40px;
+
+  /* Transitions */
+  --duration-fast: 150ms;
+  --duration-normal: 250ms;
+  --duration-slow: 400ms;
+  --ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Layers */
+  --z-globe: 0;
+  --z-controls: 10;
+  --z-panel: 20;
+  --z-header: 30;
+  --z-popup: 40;
+  --z-tooltip: 50;
+  --z-modal: 60;
+}
