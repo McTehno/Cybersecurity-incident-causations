@@ -8,11 +8,10 @@ export default function Sidebar({ period, close }: { period: string; close: () =
         <button onClick={close} aria-label="Zapri kazalnike"><X size={18} /></button>
       </h2>
       <p>{period}</p>
-      <h3>Kazalnik</h3>
-      <strong>Število incidentov</strong>
-      <div className={styles.scale} aria-hidden="true" />
-      <div className={styles.labels}><span>Manj</span><span>Več</span></div>
-      <footer>Vir · UMD Cyber Events</footer>
+      <h3>Prikaz</h3>
+      <strong>Državne meje</strong>
+      <p>Za ime države premakni kazalec nad njeno ozemlje. S klikom jo izbereš.</p>
+      <footer>Vir · Natural Earth</footer>
     </aside>
   )
 }
