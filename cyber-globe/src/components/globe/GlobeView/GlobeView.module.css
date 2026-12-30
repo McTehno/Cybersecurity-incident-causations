@@ -1,0 +1,45 @@
+.view {
+  flex: 1;
+  min-width: 0;
+  position: relative;
+  overflow: hidden;
+  background: radial-gradient(ellipse, var(--color-surface-active), var(--color-background) 72%);
+}
+.view > p {
+  position: absolute;
+  inset: 45% 0 auto;
+  text-align: center;
+}
+.controls {
+  position: absolute;
+  top: var(--space-4);
+  right: var(--space-4);
+  display: grid;
+  gap: var(--space-2);
+  max-height: 90%;
+  overflow: auto;
+}
+.controls button, .popup, .label {
+  background: var(--color-surface-overlay);
+  border: 1px solid var(--color-border-strong);
+  color: var(--color-text);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+}
+.view button svg { width: 18px; height: 18px; }
+.label {
+  font: var(--font-size-sm) var(--font-body);
+  padding: var(--space-2) var(--space-3);
+}
+.popup {
+  position: absolute;
+  left: var(--space-4);
+  bottom: var(--space-4);
+  width: min(18rem, calc(100% - 6rem));
+  padding: var(--space-4);
+  backdrop-filter: blur(var(--blur-panel));
+  animation: scale-in var(--duration-fast) var(--ease-standard);
+}
+.popup button { float: right; }
+.popup h2 { font-size: var(--font-size-lg); }
+.popup p { color: var(--color-text-secondary); font-size: var(--font-size-sm); }

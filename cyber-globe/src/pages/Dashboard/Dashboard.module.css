@@ -1,0 +1,48 @@
+.shell {
+  height: 100dvh;
+  min-height: 22rem;
+  display: grid;
+  grid-template-rows: var(--header-height) minmax(0, 1fr) var(--timeline-height);
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.workspace {
+  display: flex;
+  min-height: 0;
+}
+
+.shell button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-height: var(--control-size);
+  min-width: var(--control-size);
+  border-radius: var(--radius-sm);
+  transition: background-color var(--duration-fast);
+}
+
+.shell button:hover, .shell button[aria-expanded='true'] {
+  background: var(--color-surface-hover);
+  color: var(--color-accent);
+}
+
+.drawer {
+  margin: 0;
+  padding: 0;
+  height: 100dvh;
+  max-height: 100dvh;
+  max-width: 92vw;
+  background: var(--color-background-secondary);
+  color: var(--color-text);
+  animation: slide-in-left var(--duration-normal) var(--ease-standard);
+}
+
+.drawer[data-right='true'] {
+  margin-left: auto;
+  animation-name: slide-in-right;
+}
+
+.drawer::backdrop {
+  background: color-mix(in srgb, var(--color-background) 70%, transparent);
+}

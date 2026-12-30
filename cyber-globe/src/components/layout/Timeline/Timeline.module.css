@@ -1,0 +1,30 @@
+.timeline, .years {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+.timeline {
+  padding-inline: var(--space-4);
+  background: var(--color-background-secondary);
+  border-top: 1px solid var(--color-border);
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-sm);
+  font-variant-numeric: tabular-nums;
+}
+.years {
+  flex: 1;
+  overflow-x: auto;
+  padding: var(--space-2);
+  scrollbar-width: thin;
+}
+.timeline button {
+  flex: none;
+  padding-inline: var(--space-3);
+  border: 1px solid transparent;
+}
+.years button { flex-grow: 1; }
+.timeline button[aria-pressed='true'] {
+  color: var(--color-accent);
+  border-color: currentColor;
+  background: var(--color-surface);
+}
