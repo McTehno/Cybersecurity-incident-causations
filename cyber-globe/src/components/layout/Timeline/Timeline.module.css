@@ -1,30 +1,90 @@
-.timeline, .years {
+.wrapper {
+  position: absolute;
+  left: var(--hud-gap);
+  right: var(--hud-gap);
+  bottom: var(--hud-gap);
+  z-index: var(--z-header);
+  display: flex;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.dock {
+  pointer-events: auto;
+  max-width: 100%;
+  min-height: var(--timeline-height);
   display: flex;
   align-items: center;
   gap: var(--space-2);
-}
-.timeline {
-  padding-inline: var(--space-4);
-  background: var(--color-background-secondary);
-  border-top: 1px solid var(--color-border);
-  color: var(--color-text-secondary);
+  padding: var(--space-2) var(--space-3);
+  background: var(--color-surface-overlay);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-panel);
+  backdrop-filter: blur(var(--blur-panel));
   font-size: var(--font-size-sm);
   font-variant-numeric: tabular-nums;
 }
+
 .years {
-  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 2px;
   overflow-x: auto;
-  padding: var(--space-2);
-  scrollbar-width: thin;
+  scrollbar-width: none;
 }
-.timeline button {
+
+.years::-webkit-scrollbar {
+  display: none;
+}
+
+.divider {
+  width: 1px;
+  height: 24px;
   flex: none;
+  background: var(--color-border-strong);
+}
+
+.yearButton,
+.allButton {
+  flex: none;
+  min-height: 36px;
   padding-inline: var(--space-3);
   border: 1px solid transparent;
+  border-radius: var(--radius-full);
+  background: transparent;
+  color: var(--color-text-secondary);
+  font-weight: var(--font-weight-medium);
+  transition:
+    background-color var(--duration-fast) var(--ease-standard),
+    border-color var(--duration-fast) var(--ease-standard),
+    color var(--duration-fast) var(--ease-standard);
 }
-.years button { flex-grow: 1; }
-.timeline button[aria-pressed='true'] {
-  color: var(--color-accent);
-  border-color: currentColor;
-  background: var(--color-surface);
+
+.yearButton:hover,
+.allButton:hover {
+  background: var(--color-surface-hover);
+  color: var(--color-text);
+}
+
+.yearButton[aria-pressed='true'],
+.allButton[aria-pressed='true'] {
+  background: rgb(45 212 191 / 16%);
+  border-color: var(--color-accent);
+  color: var(--color-accent-hover);
+  box-shadow: 0 0 16px rgb(45 212 191 / 20%);
+}
+
+@media (max-width: 48rem) {
+  .dock {
+    width: 100%;
+    padding: var(--space-1) var(--space-2);
+    border-radius: var(--radius-lg);
+  }
+
+  .yearButton,
+  .allButton {
+    padding-inline: var(--space-2);
+    font-size: var(--font-size-xs);
+  }
 }

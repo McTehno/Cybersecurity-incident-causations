@@ -1,37 +1,152 @@
 .panel {
   width: min(var(--sidebar-width), 92vw);
-  flex: none;
-  height: 100%;
+  max-height: 100%;
   overflow: auto;
   display: flex;
   flex-direction: column;
+  gap: var(--space-5);
   padding: var(--space-5);
-  background: var(--color-background-secondary);
-  border-right: 1px solid var(--color-border);
+  background: var(--color-surface-overlay);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-panel);
+  backdrop-filter: blur(var(--blur-panel));
+  scrollbar-width: thin;
 }
-.panel h2, .labels {
+
+.header {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   justify-content: space-between;
+  gap: var(--space-3);
 }
-.panel h2 { font-size: var(--font-size-xl); }
-.panel p, .labels, .panel footer {
+
+.header h2 {
+  margin: 0;
+  font-size: var(--font-size-xl);
+  color: var(--color-text);
+}
+
+.periodBadge {
+  display: inline-block;
+  margin-top: var(--space-2);
+  padding: 2px 10px;
+  border-radius: var(--radius-full);
+  background: rgb(45 212 191 / 14%);
+  border: 1px solid rgb(45 212 191 / 38%);
+  color: var(--color-accent-hover);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-semibold);
+  font-variant-numeric: tabular-nums;
+}
+
+.closeButton {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--color-text-secondary);
+  transition:
+    background-color var(--duration-fast) var(--ease-standard),
+    color var(--duration-fast) var(--ease-standard);
+}
+
+.closeButton:hover {
+  background: var(--color-surface-hover);
+  color: var(--color-accent);
+}
+
+.section {
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--color-border-subtle);
+}
+
+.section h3 {
+  margin: 0 0 var(--space-2);
+  font-family: var(--font-body);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-semibold);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--color-primary-hover);
+}
+
+.caption,
+.hint {
+  margin: 0;
   color: var(--color-text-secondary);
   font-size: var(--font-size-sm);
+  line-height: 1.45;
 }
-.panel h3 {
-  margin: var(--space-10) 0 var(--space-3);
-  font: var(--font-weight-semibold) var(--font-size-xs) var(--font-body);
-  text-transform: uppercase;
-  letter-spacing: .12em;
+
+.hint kbd {
+  padding: 1px 6px;
+  border-radius: 5px;
+  border: 1px solid var(--color-border-strong);
+  background: rgb(255 255 255 / 6%);
+  color: var(--color-text);
+  font-size: var(--font-size-xs);
+  font-family: var(--font-heading);
+}
+
+.legend {
+  list-style: none;
+  margin: var(--space-4) 0 0;
+  padding: 0;
+  display: grid;
+  gap: var(--space-2);
+}
+
+.legendItem {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  font-size: var(--font-size-sm);
+}
+
+.legendZero {
+  margin-top: var(--space-2);
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--color-border-subtle);
+}
+
+.swatch {
+  width: 22px;
+  height: 14px;
+  flex: none;
+  border-radius: 4px;
+  border: 1px solid rgb(255 255 255 / 22%);
+}
+
+.range {
+  color: var(--color-text);
+  font-weight: var(--font-weight-medium);
+}
+
+.note {
+  margin-left: auto;
+  font-size: var(--font-size-xs);
   color: var(--color-text-muted);
 }
-.panel strong { font-weight: var(--font-weight-medium); }
-.scale {
-  margin: var(--space-5) 0 var(--space-2);
-  min-height: var(--space-3);
-  border-radius: var(--radius-sm);
-  background: linear-gradient(to right, var(--color-data-1), var(--color-data-2),
-    var(--color-data-3), var(--color-data-4), var(--color-data-5), var(--color-data-6));
+
+.footer {
+  margin-top: auto;
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--color-border-subtle);
+  font-size: var(--font-size-xs);
+  color: var(--color-text-muted);
 }
-.panel footer { margin-top: auto; padding-top: var(--space-8); }
+
+@media (max-width: 64rem) {
+  .panel {
+    height: 100dvh;
+    border-radius: 0;
+    border-left: none;
+  }
+}

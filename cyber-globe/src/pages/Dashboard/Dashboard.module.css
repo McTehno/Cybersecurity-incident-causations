@@ -1,40 +1,57 @@
 .shell {
+  position: relative;
+  width: 100%;
   height: 100dvh;
   min-height: 22rem;
-  display: grid;
-  grid-template-rows: var(--header-height) minmax(0, 1fr) var(--timeline-height);
-  grid-template-columns: minmax(0, 1fr);
+  overflow: hidden;
+  background: var(--color-background);
 }
 
-.workspace {
+.stage {
+  position: absolute;
+  inset: 0;
+  z-index: var(--z-globe);
+}
+
+/* Floating desktop panel anchors hug their content cleanly without stretching
+ * empty card space down to the timeline, while capping at available height. */
+.leftDock,
+.rightDock {
+  position: absolute;
+  top: calc(var(--header-height) + var(--hud-gap) * 2);
+  bottom: calc(var(--timeline-height) + var(--hud-gap) * 2);
+  z-index: var(--z-panel);
   display: flex;
-  min-height: 0;
+  align-items: flex-start;
+  pointer-events: none;
 }
 
-.shell button {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: var(--space-2);
-  min-height: var(--control-size);
-  min-width: var(--control-size);
-  border-radius: var(--radius-sm);
-  transition: background-color var(--duration-fast);
+.leftDock {
+  left: var(--hud-gap);
+  animation: slide-in-left var(--duration-normal) var(--ease-standard);
 }
 
-.shell button:hover, .shell button[aria-expanded='true'] {
-  background: var(--color-surface-hover);
-  color: var(--color-accent);
+.rightDock {
+  right: var(--hud-gap);
+  animation: slide-in-right var(--duration-normal) var(--ease-standard);
 }
 
+.leftDock > *,
+.rightDock > * {
+  pointer-events: auto;
+}
+
+/* Mobile drawer uses native <dialog> for focus trapping and Escape handling. */
 .drawer {
   margin: 0;
   padding: 0;
+  border: none;
   height: 100dvh;
   max-height: 100dvh;
   max-width: 92vw;
-  background: var(--color-background-secondary);
+  background: transparent;
   color: var(--color-text);
+  overflow: visible;
   animation: slide-in-left var(--duration-normal) var(--ease-standard);
 }
 
@@ -44,5 +61,6 @@
 }
 
 .drawer::backdrop {
-  background: color-mix(in srgb, var(--color-background) 70%, transparent);
+  background: color-mix(in srgb, var(--color-background) 72%, transparent);
+  backdrop-filter: blur(4px);
 }

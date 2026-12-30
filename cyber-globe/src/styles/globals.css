@@ -12,6 +12,7 @@
     margin: 0;
     background-color: var(--color-background);
     color: var(--color-text);
+    overflow: hidden;
   }
 
   #root {
@@ -37,7 +38,7 @@
 
   :focus-visible {
     outline: 2px solid var(--color-accent);
-    outline-offset: 4px;
+    outline-offset: 3px;
   }
 
   ::selection {
@@ -48,4 +49,26 @@
   canvas {
     display: block;
   }
+}
+
+/* Strip both react-globe.gl's legacy .scene-tooltip and float-tooltip's
+ * .float-tooltip-kap default dark rectangle so our custom pill renders
+ * cleanly without a double border, dark square backdrop, or max-width wrap. */
+.scene-tooltip,
+.float-tooltip-kap {
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  max-width: none !important;
+  pointer-events: none !important;
+  font-family: var(--font-body) !important;
+  z-index: var(--z-tooltip) !important;
+}
+
+/* Hide three-render-objects' default English navigation hint so it never
+ * peeks out behind the Slovenian Timeline dock. */
+.scene-nav-info {
+  display: none !important;
 }

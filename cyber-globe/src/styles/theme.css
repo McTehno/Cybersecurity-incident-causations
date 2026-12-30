@@ -1,32 +1,42 @@
 :root {
   color-scheme: dark;
 
+  /*
+   * Slide-aligned royal indigo-violet theme (matches presentation_style.py
+   * and the Google Slides deck: #140240 navy, #2F197D indigo, #4F0B81 purple,
+   * #FF40E0 / #FF96FF magenta, #008AD7 electric blue, #2dd4bf mint teal).
+   * Editing values here automatically re-skins both the glass HUD and the globe.
+   */
+
   /* Backgrounds */
-  --color-background: #080611;
-  --color-background-secondary: #0e0b1a;
+  --color-background: #0d0329;
+  --color-background-secondary: #140240;
+  --color-background-accent: #2f197d;
+  --color-background-purple: #4f0b81;
 
-  /* Surfaces */
-  --color-surface: #151025;
-  --color-surface-hover: #211831;
-  --color-surface-active: #2c2042;
-  --color-surface-overlay: rgb(21 16 37 / 88%);
+  /* Frosted glass surfaces */
+  --color-surface: rgb(26 11 72 / 74%);
+  --color-surface-hover: rgb(52 24 128 / 82%);
+  --color-surface-active: rgb(88 22 148 / 88%);
+  --color-surface-overlay: rgb(19 6 58 / 84%);
 
-  /* Borders */
-  --color-border: #342849;
-  --color-border-subtle: #251d36;
-  --color-border-strong: #594176;
+  /* Luminous borders echoing Slide 6 cards */
+  --color-border: rgb(214 188 255 / 22%);
+  --color-border-subtle: rgb(214 188 255 / 12%);
+  --color-border-strong: rgb(232 212 255 / 40%);
 
-  /* Text */
-  --color-text: #f5f3ff;
-  --color-text-secondary: #b4aec6;
-  --color-text-muted: #938ba8;
+  /* High-contrast projector-safe text */
+  --color-text: #f8f6ff;
+  --color-text-secondary: #cbc2e6;
+  --color-text-muted: #9e92c2;
 
-  /* Brand */
-  --color-primary: #a78bfa;
-  --color-primary-hover: #c4b5fd;
-  --color-primary-active: #8b5cf6;
+  /* Brand accents */
+  --color-primary: #ff40e0;
+  --color-primary-hover: #ff96ff;
+  --color-primary-active: #d926be;
   --color-accent: #2dd4bf;
   --color-accent-hover: #5eead4;
+  --color-electric-blue: #008ad7;
 
   /* Semantic colors */
   --color-success: #4ade80;
@@ -34,26 +44,33 @@
   --color-error: #f87171;
   --color-info: #60a5fa;
 
-  /* Globe */
-  --color-globe-ocean: #090b20;
-  --color-globe-border: #d8b4fe;
+  /* 3D Globe colors (note: --color-globe-land is explicitly defined here).
+   * --color-globe-border MUST use comma-separated rgba(...) syntax because
+   * three-globe parses polygonStrokeColor with d3-color, which returns null
+   * for CSS Color Level 4 space-separated rgb(r g b / a%) strings. */
+  --color-globe-ocean: #08031d;
+  --color-globe-land: #1c1538;
+  --color-globe-no-data: #1c1538;
+  --color-globe-border: rgba(235, 224, 255, 0.36);
   --color-globe-atmosphere: #a855f7;
-  --color-globe-selected: var(--color-accent);
-  --color-globe-no-data: #302940;
+  --color-globe-hover: #e0f7ff;
+  --color-globe-selected: #2dd4bf;
 
-  /* Sequential data visualization palette */
-  --color-data-1: #ede9fe;
-  --color-data-2: #d8b4fe;
-  --color-data-3: #c084fc;
-  --color-data-4: #a855f7;
-  --color-data-5: #9333ea;
-  --color-data-6: #6b21a8;
+  /* High-separation multi-hue 6-step choropleth palette aligned with the
+   * Google Slides deck and presentation_style.py (every neighbor pair has
+   * CIELAB dE > 35 so adjacent buckets read clearly on projectors). */
+  --color-data-1: #243c94;
+  --color-data-2: #0073c4;
+  --color-data-3: #b44ef0;
+  --color-data-4: #ff40c8;
+  --color-data-5: #ff7a45;
+  --color-data-6: #ffd966;
 
-  /* Categorical data visualization palette */
+  /* Categorical palette reserved for future template extensions */
   --color-chart-1: var(--color-primary);
   --color-chart-2: var(--color-accent);
-  --color-chart-3: #60a5fa;
-  --color-chart-4: #f472b6;
+  --color-chart-3: var(--color-electric-blue);
+  --color-chart-4: #a78bfa;
   --color-chart-5: #fbbf24;
   --color-chart-6: #4ade80;
 
@@ -70,28 +87,30 @@
   --space-16: 4rem;
 
   /* Border radius */
-  --radius-sm: 6px;
-  --radius-md: 10px;
-  --radius-lg: 14px;
-  --radius-xl: 20px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 22px;
   --radius-full: 9999px;
 
   /* Shadows */
-  --shadow-sm: 0 2px 8px rgb(0 0 0 / 15%);
-  --shadow-md: 0 8px 24px rgb(0 0 0 / 25%);
-  --shadow-lg: 0 16px 48px rgb(0 0 0 / 35%);
-  --shadow-glow: 0 0 24px rgb(167 139 250 / 15%);
+  --shadow-sm: 0 2px 10px rgb(5 1 20 / 28%);
+  --shadow-md: 0 8px 26px rgb(5 1 20 / 38%);
+  --shadow-lg: 0 16px 48px rgb(5 1 20 / 50%);
+  --shadow-panel: 0 12px 36px rgb(5 1 20 / 48%), inset 0 1px 0 rgb(255 255 255 / 10%);
+  --shadow-glow: 0 0 28px rgb(255 64 224 / 24%);
 
-  /* Effects */
-  --blur-panel: 16px;
+  /* Glass effects */
+  --blur-panel: 18px;
   --blur-overlay: 24px;
 
-  /* Layout */
-  --header-height: 64px;
-  --sidebar-width: 288px;
-  --statistics-panel-width: 360px;
-  --timeline-height: 88px;
-  --control-size: 40px;
+  /* Floating HUD layout metrics (single source of truth for panel offsets) */
+  --hud-gap: 16px;
+  --header-height: 60px;
+  --sidebar-width: 280px;
+  --statistics-panel-width: 308px;
+  --timeline-height: 60px;
+  --control-size: 38px;
 
   /* Transitions */
   --duration-fast: 150ms;
@@ -99,7 +118,7 @@
   --duration-slow: 400ms;
   --ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
 
-  /* Layers */
+  /* Stacking layers */
   --z-globe: 0;
   --z-controls: 10;
   --z-panel: 20;

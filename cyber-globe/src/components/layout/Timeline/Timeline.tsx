@@ -1,22 +1,41 @@
 import styles from './Timeline.module.css'
 
-interface Props {
+interface TimelineProps {
   year: number | null
   select: (year: number | null) => void
 }
 
-const years = Array.from({ length: 12 }, (_, index) => 2014 + index)
+const YEARS = Array.from({ length: 12 }, (_, index) => 2014 + index)
 
-export default function Timeline({ year, select }: Props) {
+export default function Timeline({ year, select }: TimelineProps) {
   return (
-    <footer className={styles.timeline} aria-label="Časovnica">
-      <div className={styles.years}>
-        {years.map(value => (
-          <button key={value} aria-pressed={value === year}
-            onClick={() => select(value)}>{value}</button>
-        ))}
-      </div>
-      <button aria-pressed={year === null} onClick={() => select(null)}>Vsa leta</button>
+    <footer className={styles.wrapper} aria-label="Časovnica">
+      <nav className={styles.dock} aria-label="Izbira leta">
+        <div className={styles.years}>
+          {YEARS.map(value => (
+            <button
+              key={value}
+              type="button"
+              className={styles.yearButton}
+              aria-pressed={value === year}
+              onClick={() => select(value)}
+            >
+              {value}
+            </button>
+          ))}
+        </div>
+
+        <span className={styles.divider} aria-hidden="true" />
+
+        <button
+          type="button"
+          className={styles.allButton}
+          aria-pressed={year === null}
+          onClick={() => select(null)}
+        >
+          Vsa leta
+        </button>
+      </nav>
     </footer>
   )
 }
