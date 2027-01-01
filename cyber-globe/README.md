@@ -46,3 +46,10 @@ in the terminal.
 | `npm run build` | Build the application for production |
 | `npm run preview` | Preview the production build |
 | `npm run lint` | Check code quality |
+
+## Izvor in tarče
+
+Open [CyberGlobe](https://mctehno.github.io/Cybersecurity-incident-causations/#izvor-in-tarce)
+after deployment, or append `#izvor-in-tarce` to the local URL.
+To refresh the bundled records, run `python scripts/generate_connections.py`
+from this directory with the project's deduplicated UMD CSV available.

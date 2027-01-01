@@ -234,3 +234,28 @@
   font-size: var(--font-size-sm);
   color: var(--color-text-secondary);
 }
+
+.view[data-connections='true'] .canvasLayer {
+  bottom: calc((var(--timeline-height) - var(--header-height)) / 2);
+}
+@media (min-width: 64.01rem) {
+  .view[data-connections='true'][data-left-open='true'][data-right-open='false'] .canvasLayer {
+    left: min(8vw, 120px);
+  }
+  .view[data-connections='true'][data-left-open='false'][data-right-open='true'] .canvasLayer {
+    right: min(8vw, 120px);
+  }
+}
+.anchor {
+  pointer-events: none;
+  white-space: nowrap;
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-semibold);
+  background: var(--color-surface-overlay);
+  color: var(--color-text);
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--radius-sm);
+  border-left: 2px solid var(--color-flow-forward);
+  transform: translate(-50%, -145%);
+}
+.anchor[data-target='true'] { border-color: var(--color-flow-reverse); transform: translate(-50%, 45%); }

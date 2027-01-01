@@ -56,6 +56,19 @@
   --color-globe-hover: #e0f7ff;
   --color-globe-selected: #2dd4bf;
 
+  /* Connections view: direction, incident type and calm land underneath.
+   * Hex only, because Three.js parses these values. */
+  --color-flow-forward: #38bdf8;
+  --color-flow-reverse: #ff9a5c;
+  --color-flow-unknown: #b9a8ea;
+  --color-flow-summary: #a78bfa;
+  --color-type-1: #ff40e0;
+  --color-type-2: #38bdf8;
+  --color-type-3: #2dd4a8;
+  --color-connection-land: #2a1d57;
+  --color-connection-attacker: #273e65;
+  --color-connection-target: #613d51;
+
   /* High-separation multi-hue 6-step choropleth palette aligned with the
    * Google Slides deck and presentation_style.py (every neighbor pair has
    * CIELAB dE > 35 so adjacent buckets read clearly on projectors). */
@@ -110,6 +123,8 @@
   --sidebar-width: 280px;
   --statistics-panel-width: 308px;
   --timeline-height: 60px;
+  --connection-timeline-height: 112px;
+  --connection-bar-height: 58px;
   --control-size: 38px;
 
   /* Transitions */

@@ -1,0 +1,66 @@
+.root {
+  min-width: 0;
+}
+.trigger {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-2) var(--space-3);
+  background: var(--color-surface);
+  text-align: left;
+}
+.text {
+  display: grid;
+  min-width: 0;
+}
+.label,
+.list small {
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-xs);
+}
+.value {
+  font-weight: var(--font-weight-semibold);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.results {
+  padding-block: var(--space-2);
+}
+.search,
+.list li,
+.list span {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+.search {
+  padding: var(--space-2);
+  border-bottom: 1px solid var(--color-accent);
+}
+.search input {
+  min-width: 0;
+  outline: none;
+}
+.list {
+  max-height: min(22vh, 190px);
+  overflow-y: auto;
+  scrollbar-width: thin;
+}
+.list li {
+  justify-content: space-between;
+  cursor: pointer;
+  min-height: 36px;
+  padding: var(--space-2);
+}
+.list li[data-active='true'] {
+  background: var(--color-surface-hover);
+}
+.list li[aria-selected='true'] {
+  color: var(--color-accent);
+}
+.empty {
+  padding: var(--space-2);
+  color: var(--color-text-secondary);
+}

@@ -7,6 +7,11 @@
   background: var(--color-background);
 }
 
+/* The connections dock is taller, so everything above it moves up with it. */
+.shell[data-view='connections'] {
+  --timeline-height: var(--connection-timeline-height);
+}
+
 .stage {
   position: absolute;
   inset: 0;
@@ -41,26 +46,45 @@
   pointer-events: auto;
 }
 
-/* Mobile drawer uses native <dialog> for focus trapping and Escape handling. */
-.drawer {
-  margin: 0;
-  padding: 0;
-  border: none;
-  height: 100dvh;
-  max-height: 100dvh;
-  max-width: 92vw;
-  background: transparent;
-  color: var(--color-text);
-  overflow: visible;
-  animation: slide-in-left var(--duration-normal) var(--ease-standard);
+.compact,
+.route {
+  position: absolute;
+  z-index: var(--z-panel);
+  top: calc(var(--header-height) + var(--hud-gap) * 2);
+  left: var(--hud-gap);
 }
-
-.drawer[data-right='true'] {
-  margin-left: auto;
-  animation-name: slide-in-right;
+.compact {
+  bottom: calc(var(--timeline-height) + var(--hud-gap) * 2);
+  max-width: calc(100% - var(--hud-gap) * 2);
+  pointer-events: none;
 }
-
-.drawer::backdrop {
-  background: color-mix(in srgb, var(--color-background) 72%, transparent);
-  backdrop-filter: blur(4px);
+.compact > * {
+  pointer-events: auto;
+  max-width: 100%;
+}
+.compact[data-right='true'] {
+  left: auto;
+  right: var(--hud-gap);
+}
+.route {
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-full);
+  background: var(--color-surface-overlay);
+  border: 1px solid var(--color-border);
+  font-size: var(--font-size-sm);
+}
+@media (max-width: 64rem) {
+  .shell {
+    --connection-timeline-height: 184px;
+    --hud-gap: 8px;
+  }
+  .shell[data-right='true'] .route {
+    display: none;
+  }
+}
+@media (max-height: 34rem) {
+  .compact {
+    bottom: var(--hud-gap);
+    z-index: calc(var(--z-header) + 1);
+  }
 }

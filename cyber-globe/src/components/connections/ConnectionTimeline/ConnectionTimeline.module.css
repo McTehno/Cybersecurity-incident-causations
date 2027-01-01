@@ -1,0 +1,298 @@
+.wrapper {
+  composes: wrapper from '../../layout/Timeline/Timeline.module.css';
+}
+
+.dock {
+  pointer-events: auto;
+  width: 100%;
+  height: var(--connection-timeline-height);
+  display: grid;
+  grid-template:
+    'player chart all' minmax(0,1fr) / auto minmax(0, 1fr) auto;
+  align-items: center;
+  column-gap: var(--space-5);
+  padding: var(--space-3) var(--space-4) var(--space-2);
+  background: var(--color-surface-overlay);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-panel);
+  backdrop-filter: blur(var(--blur-panel));
+  font-size: var(--font-size-sm);
+}
+
+.player {
+  grid-area: player;
+  display: grid;
+  grid-template-columns: auto auto minmax(9rem, auto);
+  grid-template-rows: auto 18px;
+  padding-right: var(--space-4);
+  border-right: 1px solid var(--color-border);
+  align-items: center;
+  gap: 0 var(--space-2);
+}
+
+.play {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border: 1px solid var(--color-accent);
+  border-radius: var(--radius-full);
+  color: var(--color-accent-hover);
+}
+
+.speed {
+  font-size: var(--font-size-sm);
+  background: var(--color-background-secondary);
+  cursor: pointer;
+  padding: var(--space-1);
+  min-width: 52px;
+  min-height: 32px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  color: var(--color-text-secondary);
+}
+
+.play:hover,
+.speed:hover {
+  background: var(--color-surface-hover);
+}
+
+.readout {
+  min-width: 0; padding-left: var(--space-1);
+}
+
+.date {
+  display: block;
+  color: var(--color-text-secondary);
+  font-variant-numeric: tabular-nums;
+}
+
+.counts {
+  display: flex;
+  gap: var(--space-4);
+  color: var(--color-text-secondary);
+  white-space: nowrap;
+}
+
+.counts strong {
+  color: var(--color-text);
+  font-family: var(--font-heading);
+  font-size: var(--font-size-lg);
+  line-height: 1.2;
+}
+
+.forward,
+.reverse {
+  border-bottom: 2px solid var(--color-flow-forward);
+}
+
+.reverse {
+  border-color: var(--color-flow-reverse);
+}
+
+.chart {
+  grid-area: chart;
+  position: relative;
+  height: 100%;
+}
+
+.years {
+  display: flex;
+  height: 100%;
+}
+
+.years button {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  border-radius: var(--radius-sm);
+  color: var(--color-text-secondary);
+}
+
+.years button:hover {
+  background: var(--color-surface-hover);
+}
+
+.years button[aria-pressed='true'] {
+  background: rgb(45 212 191 / 12%);
+  color: var(--color-accent-hover);
+}
+
+.months {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  gap: 1px;
+  padding: 18px 2px 0;
+}
+
+.month {
+  position: relative;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.month span {
+  height: calc(var(--share) * 100%);
+  border-radius: 1px;
+  background: var(--color-flow-forward);
+}
+
+/* Mirrored bars: each direction gets its own half around one baseline. */
+.months[data-mirrored='true'] .month span {
+  position: absolute;
+  inset-inline: 0;
+  bottom: 50%;
+  height: calc(var(--share) * 50%);
+}
+
+.months[data-mirrored='true'] .month span:last-child {
+  top: calc(50% + 1px);
+  bottom: auto;
+  background: var(--color-flow-reverse);
+}
+
+.years button[data-dimmed='true'] .months {
+  opacity: 0.5;
+}
+
+.yearLabel {
+  flex: none;
+  overflow: hidden;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.7;
+}
+
+.milestone,
+.playhead {
+  position: absolute;
+  top: 0;
+  bottom: 24px;
+  pointer-events: none;
+}
+
+.milestone {
+  border-left: 1px dashed var(--color-primary-hover);
+}
+
+.milestone span {
+  position: absolute;
+  top: -3px;
+  right: 5px;
+  color: var(--color-primary-hover);
+  font-size: var(--font-size-xs);
+  white-space: nowrap;
+}
+
+.playhead {
+  width: 2px;
+  margin-left: -1px;
+  background: var(--color-accent);
+}
+
+.allButton {
+  composes: allButton from '../../layout/Timeline/Timeline.module.css';
+  grid-area: all;
+}
+
+.scrubber {
+  grid-column: 1 / -1;
+  width: 100%;
+  height: 18px;
+  appearance: none;
+  background: linear-gradient(var(--color-border), var(--color-border)) center / 100% 3px no-repeat;
+  cursor: pointer;
+}
+
+.scrubber::-webkit-slider-thumb {
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: var(--radius-full);
+  background: var(--color-accent);
+}
+
+.scrubber::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border: none;
+  border-radius: var(--radius-full);
+  background: var(--color-accent);
+}
+
+@media (max-width: 64rem) {
+  .dock {
+    grid-template:
+      'player all' auto
+      'chart chart' minmax(0, 1fr) / minmax(0, 1fr) auto;
+    padding-inline: var(--space-3);
+  }
+
+  .player {border-right: 0; padding: 0; grid-template-columns: auto auto minmax(0,1fr);}
+  .play {
+    width: 40px;
+    height: 40px;
+  }
+}
+
+@media (max-width: 40rem) {
+  .milestone span {
+    display: none;
+  }
+
+  .century {
+    display: none;
+  }
+
+  .yearLabel::before {
+    content: '’';
+  }
+
+  .readout {
+    min-width: 0;
+  }
+
+  .counts {
+    gap: var(--space-2);
+  }
+
+  .counts strong {
+    font-size: var(--font-size-sm);
+  }
+}
+.period {
+  font-size: var(--font-size-xs);
+  color: var(--color-accent);
+  font-variant-numeric: tabular-nums;
+}
+.milestone[data-split='true'] {
+  border-left: 2px solid var(--color-flow-reverse);
+}
+.milestone[data-split='true'] span {
+  color: var(--color-flow-reverse);
+}
+@media (max-width: 45rem) {
+  .period {
+    font-size: 10px;
+  }
+  .player {
+    gap: var(--space-1);
+  }
+  .dock {
+    column-gap: var(--space-1);
+  }
+}
+
+@media(max-width: 32rem) {
+  .counts {font-size: var(--font-size-xs); gap: var(--space-1);}
+  .date {font-size: var(--font-size-xs);}
+  .dock {padding-inline: var(--space-2);}
+  .allButton {padding-inline: var(--space-1); font-size: var(--font-size-xs);}
+  .speed {font-size: var(--font-size-xs); min-width: 0; padding: 0;}
+  .period {white-space: normal;}
+}
