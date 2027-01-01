@@ -48,16 +48,32 @@
   filter: drop-shadow(0 0 8px rgb(255 64 224 / 45%));
 }
 
-.activeTab {
+.tabs {
+  display: flex;
+  gap: var(--space-1);
   margin-left: var(--space-4);
+}
+
+.tab,
+.activeTab {
   padding: 5px 12px;
   border-radius: var(--radius-full);
-  background: rgb(255 64 224 / 14%);
-  border: 1px solid rgb(255 150 255 / 32%);
-  color: var(--color-text);
+  border: 1px solid transparent;
+  color: var(--color-text-secondary);
   font-size: var(--font-size-xs);
   font-weight: var(--font-weight-medium);
   letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+.tab:hover {
+  background: var(--color-surface-hover);
+}
+
+.activeTab {
+  background: rgb(255 64 224 / 14%);
+  border-color: rgb(255 150 255 / 32%);
+  color: var(--color-text);
 }
 
 .actions {
@@ -109,9 +125,18 @@
 }
 
 @media (max-width: 48rem) {
-  .activeTab,
+  .brand h1,
   .statsButton span {
     display: none;
+  }
+
+  .tabs {
+    margin-left: 0;
+  }
+
+  .tab,
+  .activeTab {
+    padding-inline: var(--space-2);
   }
 
   .bar {
@@ -121,5 +146,33 @@
 
   .statsButton {
     padding-inline: var(--space-2);
+  }
+}
+
+/* On phones the panels are drawers, so the clean-view button has no job. */
+@media (max-width: 30rem) {
+  .focusButton {
+    display: none;
+  }
+
+  .brand {
+    display: none;
+  }
+}
+@media (max-width: 30rem) {
+  .bar,
+  .actions,
+  .tabs {
+    gap: 2px;
+  }
+  .tab,
+  .activeTab {
+    padding-inline: 4px;
+    font-size: var(--font-size-xs);
+  }
+  .iconButton,
+  .statsButton {
+    min-width: 32px;
+    padding: 4px;
   }
 }

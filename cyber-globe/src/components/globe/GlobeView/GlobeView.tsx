@@ -1,4 +1,4 @@
-import { lazy, Suspense, useCallback, useEffect, useRef, useState } from 'react'
+import { lazy, Suspense, useMemo, useCallback, useEffect, useRef, useState } from 'react'
 import type { GlobeMethods } from 'react-globe.gl'
 import { LocateFixed, Minus, Pause, Play, Plus, X } from 'lucide-react'
 import type { ShaderMaterial } from 'three'
@@ -10,11 +10,15 @@ import {
   type IncidentDataset,
 } from '../../../data/incidents'
 import { readGlobeTheme } from '../../../theme/globeTheme'
+import type { ConnectionCountry } from '../../../data/connections'
+import type { FrameListener } from '../../../hooks/useConnectionPlayback'
+import { ConnectionLayer, getConnectionCamera, type ConnectionScene } from './connectionLayer'
 import { createSurfaceMaterial } from './surface'
 import styles from './GlobeView.module.css'
 
 const Globe = lazy(() => import('react-globe.gl'))
 const HOME_VIEW = { lat: 28, lng: 16, altitude: 1.9 }
+const CONNECTION_FLIGHT_MS = 1400
 
 interface CountryFeature {
   id: string
@@ -36,6 +40,14 @@ interface GlobeViewProps {
   incidents: IncidentDataset | null
   leftOpen: boolean
   rightOpen: boolean
+  /** Turns the globe into the connections view; omitted in the global overview. */
+  connections?: GlobeConnections | null
+}
+
+export interface GlobeConnections {
+  scene: ConnectionScene
+  subscribe: (listener: FrameListener) => () => void
+  assign: (side: 'attacker' | 'target', iso3: string | null) => void
 }
 
 /**
@@ -65,13 +77,13 @@ function CornerWaves() {
         </linearGradient>
       </defs>
       <g fill="none" stroke="url(#cg-wave-top)" strokeWidth="1.15" opacity="0.22">
-        {strands.map(i => (
+        {strands.map((i) => (
           <path
             key={`tl-${i}`}
             d={`M ${-60 + i * 10} ${-20 + i * 8} C ${140 + i * 18} ${120 + i * 9}, ${190 + i * 8} ${30 + i * 14}, ${440 + i * 22} ${-40 + i * 10}`}
           />
         ))}
-        {strands.map(i => (
+        {strands.map((i) => (
           <path
             key={`tr-${i}`}
             d={`M ${960 + i * 18} ${-40 + i * 10} C ${1120 + i * 12} ${150 + i * 14}, ${1260 - i * 8} ${90 + i * 18}, ${1520 + i * 8} ${240 + i * 14}`}
@@ -79,13 +91,13 @@ function CornerWaves() {
         ))}
       </g>
       <g fill="none" stroke="url(#cg-wave-bottom)" strokeWidth="1.15" opacity="0.2">
-        {strands.map(i => (
+        {strands.map((i) => (
           <path
             key={`bl-${i}`}
             d={`M ${-60 + i * 10} ${660 + i * 14} C ${120 + i * 14} ${580 + i * 16}, ${240 + i * 18} ${780 + i * 12}, ${490 + i * 18} ${940 + i * 8}`}
           />
         ))}
-        {strands.map(i => (
+        {strands.map((i) => (
           <path
             key={`br-${i}`}
             d={`M ${1020 + i * 16} ${940 - i * 8} C ${1180 + i * 10} ${740 + i * 12}, ${1290 - i * 6} ${690 + i * 14}, ${1520 + i * 6} ${610 + i * 16}`}
@@ -102,9 +114,11 @@ export default function GlobeView({
   incidents,
   leftOpen,
   rightOpen,
+  connections = null,
 }: GlobeViewProps) {
   const host = useRef<HTMLElement>(null)
   const globe = useRef<GlobeMethods | undefined>(undefined)
+  const positioned = useRef(false)
   const [theme] = useState(readGlobeTheme)
   // Lazy useState initializer keeps ShaderMaterials stable across React 19
   // StrictMode's simulated unmount/remount cycle without prematurely disposing
@@ -114,7 +128,7 @@ export default function GlobeView({
     noData: createSurfaceMaterial(theme.noData, theme.atmosphere),
     hover: createSurfaceMaterial(theme.hover, theme.atmosphere),
     selected: createSurfaceMaterial(theme.selected, theme.atmosphere),
-    scale: theme.scale.map(hex => createSurfaceMaterial(hex, theme.atmosphere)),
+    scale: theme.scale.map((hex) => createSurfaceMaterial(hex, theme.atmosphere)),
   }))
   const [size, setSize] = useState({ width: 0, height: 0 })
   const [countries, setCountries] = useState<CountryFeature[]>([])
@@ -124,6 +138,13 @@ export default function GlobeView({
   const [hover, setHover] = useState<object | null>(null)
   const [reduced] = useState(() => matchMedia('(prefers-reduced-motion: reduce)').matches)
   const [rotate, setRotate] = useState(!reduced)
+  const [layer, setLayer] = useState<ConnectionLayer | null>(null)
+  const scene = connections?.scene ?? null
+  const subscribe = connections?.subscribe
+  const attacker = scene?.selection.attacker ?? null
+  const target = scene?.selection.target ?? null
+  const hasFocus = attacker !== null || target !== null
+  const showConnections = scene !== null
 
   useEffect(() => {
     const element = host.current
@@ -141,7 +162,7 @@ export default function GlobeView({
     fetch(`${import.meta.env.BASE_URL}data/geography/countries-globe.geojson`, {
       signal: controller.signal,
     })
-      .then(async response => {
+      .then(async (response) => {
         if (!response.ok) throw Error(String(response.status))
         const data = await response.json()
         if (!Array.isArray(data.features) || !data.features.length) throw Error('GeoJSON')
@@ -157,7 +178,7 @@ export default function GlobeView({
     const api = globe.current
     if (!ready || !api) return
     const controls = api.controls()
-    controls.autoRotate = rotate && !hover && !selected
+    controls.autoRotate = rotate && !hover && !selected && !hasFocus
     controls.autoRotateSpeed = 0.42
     controls.enablePan = false
     controls.minDistance = 112
@@ -167,7 +188,56 @@ export default function GlobeView({
     return () => {
       controls.removeEventListener('start', stopOnDrag)
     }
-  }, [ready, rotate, hover, selected])
+  }, [ready, rotate, hover, selected, hasFocus])
+
+  // The layer lives exactly as long as the connections view is open.
+  useEffect(() => {
+    const api = globe.current
+    if (!ready || !api || !showConnections) return
+    setSelected(null)
+    const created = new ConnectionLayer(api, theme)
+    setLayer(created)
+    return () => {
+      setLayer(null)
+      created.dispose()
+    }
+  }, [ready, showConnections, theme])
+
+  useEffect(() => {
+    if (!layer || !scene || !subscribe) return
+    layer.setScene(scene)
+    return subscribe((from, to, seconds) => layer.update(from, to, seconds))
+  }, [layer, scene, subscribe])
+
+  // Move the camera only when the countries change, not on every filter.
+  const data = scene?.data
+  const anchors = useMemo(
+    () =>
+      data?.countries.filter((country) => country.iso3 === attacker || country.iso3 === target) ??
+      [],
+    [data, attacker, target],
+  )
+  const anchorLabel = useCallback(
+    (item: object) => {
+      const country = item as ConnectionCountry
+      const el = document.createElement('span')
+      el.className = styles.anchor
+      el.dataset.target = String(country.iso3 === target)
+      el.textContent = country.name
+      return el
+    },
+    [target],
+  )
+  useEffect(() => {
+    const api = globe.current
+    const element = host.current
+    if (!ready || !api || !element || !data) return
+    const view = getConnectionCamera(
+      { data, selection: { attacker, target, bothWays: false } },
+      element.clientWidth / element.clientHeight,
+    )
+    api.pointOfView(view ?? HOME_VIEW, reduced ? 0 : CONNECTION_FLIGHT_MS)
+  }, [ready, data, attacker, target, reduced])
 
   useEffect(() => {
     if (!selected) return
@@ -198,14 +268,25 @@ export default function GlobeView({
       countNode.className = count > 0 ? styles.labelCount : styles.labelCountZero
       countNode.textContent = formatNumber(count)
 
-      pill.append(nameNode, countNode)
+      if (data) {
+        const iso = country.properties.iso3
+        if (iso && data.indexByIso3.has(iso) && iso !== attacker) {
+          countNode.textContent = iso === target ? 'Odstrani tarčo' : 'Izberi tarčo'
+          countNode.className = styles.labelCount
+          pill.append(nameNode, countNode)
+        } else pill.append(nameNode)
+      } else pill.append(nameNode, countNode)
       return pill.outerHTML
     },
-    [incidents, year],
+    [incidents, year, data, attacker, target],
   )
 
   const getPolygonMaterial = useCallback(
     (item: object): ShaderMaterial => {
+      if (layer) {
+        const { iso3, name } = (item as CountryFeature).properties
+        return layer.getSurface(iso3 ?? name)
+      }
       if (item === selected) return materials.selected
       if (item === hover) return materials.hover
       const country = item as CountryFeature
@@ -213,17 +294,22 @@ export default function GlobeView({
       const bucket = getBucketIndex(count, year)
       return bucket === -1 ? materials.noData : materials.scale[bucket]
     },
-    [materials, selected, hover, incidents, year],
+    [layer, materials, selected, hover, incidents, year],
   )
 
   const getPolygonAltitude = useCallback(
-    (item: object) => (item === selected || item === hover ? 0.014 : 0.006),
-    [selected, hover],
+    (item: object) => (!layer && (item === selected || item === hover) ? 0.014 : 0.006),
+    [layer, selected, hover],
   )
 
   function resetView() {
     setSelected(null)
-    globe.current?.pointOfView(HOME_VIEW, reduced ? 0 : 450)
+    const element = host.current
+    const view =
+      scene && element
+        ? getConnectionCamera(scene, element.clientWidth / element.clientHeight)
+        : null
+    globe.current?.pointOfView(view ?? HOME_VIEW, reduced ? 0 : 450)
   }
 
   function zoom(factor: number) {
@@ -243,6 +329,7 @@ export default function GlobeView({
       aria-label="Interaktivni globus"
       data-left-open={leftOpen}
       data-right-open={rightOpen}
+      data-connections={showConnections}
     >
       <CornerWaves />
       <div className={styles.halo} aria-hidden="true" />
@@ -271,9 +358,17 @@ export default function GlobeView({
               atmosphereAltitude={0.18}
               animateIn={false}
               onGlobeReady={() => {
+                // The library can report readiness twice; a late second call
+                // must not undo a camera flight that has already started.
+                if (positioned.current) return
+                positioned.current = true
                 globe.current?.pointOfView(HOME_VIEW, 0)
                 setReady(true)
               }}
+              htmlElementsData={anchors}
+              htmlElement={anchorLabel}
+              htmlAltitude={0.015}
+              htmlTransitionDuration={0}
               polygonsData={countries}
               // Keep transitions at 0 so countries don't tween up from inside
               // the ocean sphere on mount or z-fight during fast hover sweeps.
@@ -285,8 +380,15 @@ export default function GlobeView({
               polygonCapMaterial={getPolygonMaterial}
               polygonLabel={renderLabel}
               onPolygonHover={setHover}
-              onPolygonClick={item => {
-                setSelected(item as CountryFeature)
+              onPolygonClick={(item) => {
+                const country = item as CountryFeature
+                const iso = country.properties.iso3
+                if (connections) {
+                  if (!iso || !data?.indexByIso3.has(iso) || iso === attacker) return
+                  connections.assign('target', iso === target ? null : iso)
+                } else {
+                  setSelected(country)
+                }
                 setRotate(false)
               }}
               onGlobeClick={() => setSelected(null)}
@@ -318,7 +420,7 @@ export default function GlobeView({
             title={rotate ? 'Ustavi vrtenje' : 'Začni vrtenje'}
             onClick={() => {
               setSelected(null)
-              setRotate(value => !value)
+              setRotate((value) => !value)
             }}
           >
             {rotate ? <Pause /> : <Play />}
@@ -326,7 +428,7 @@ export default function GlobeView({
         </div>
       )}
 
-      {selected && (
+      {selected && !connections && (
         <aside className={styles.popup} aria-live="polite">
           <div className={styles.popupHeader}>
             <div className={styles.popupHeading}>
